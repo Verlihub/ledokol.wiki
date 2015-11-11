@@ -1,5 +1,4 @@
-`
- !antiadd \<lre\> \<priority\> \<action\> \<flags\> - Add antispam entry
+` !antiadd \<lre\> \<priority\> \<action\> \<flags\> - Add antispam entry
  !antilist - Antispam list
  !antidel \<lre\> - Delete antispam entry
  !antiexadd \<lre\> - Add antispam exception entry
@@ -151,5 +150,4 @@
  !ledoset \<variable\> \<value\> - Change configuration variable
  !ledover [force|dev] - Perform script update
  !ledohelp - This list of commands
- !ledostats - Ledokol statistics
-`
+ !ledostats - Ledokol statistics`
