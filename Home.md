@@ -1,1 +1,1 @@
-Welcome to the ledokol wiki!
+Welcome to Ledokol Wiki
