@@ -1,4 +1,3 @@
-Stable: 2.8.7
-
-[Downloads](http://ledo.feardc.net/)
+Stable: 2.8.7<br>
+[Downloads](http://ledo.feardc.net/)<br>
 [Transifex](https://www.transifex.com/feardc/ledokol/)
