@@ -22,7 +22,7 @@
 ` !respexadd <nick or ip> ` <br> Add chat responder exception <br><br>
 ` !respexlist ` <br> Chat responder exception list <br><br>
 ` !respexdel <nick or ip> ` <br> Delete chat responder exception  <br><br>
-## Hub News<br>
+## News Items<br>
 ` !newsadd <string> ` <br> Add news item <br><br>
 ` !newsdel <date> ` <br> Delete news items <br><br>
 ## Offline Messages
