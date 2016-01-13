@@ -1,2 +1,1 @@
-# Security Commands
-## Operator Security Commands
+# Operator Security Commands
