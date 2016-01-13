@@ -34,16 +34,6 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
  * 
 
-* [Entertainment Commands](https://github.com/Verlihub/ledokol/wiki/Entertainment-Commands#entertainment-commands)
- * 
- * 
- * 
- * 
- * 
- * 
- * 
- * 
-
 * [Hub Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#hub-commands)
  * [Notification Controls](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
  * 
