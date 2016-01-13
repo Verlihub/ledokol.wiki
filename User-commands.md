@@ -1,3 +1,48 @@
+# User Commands
+` !gagipadd <lre> <flags> ` <br> Add IP gag<br><br>
+` !gagiplist ` <br> IP gag list<br><br><br><br>
+` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
+<br><br>
+` !gagccadd <lre> <flags> ` <br> Add country code gag<br><br>
+` !gagcclist ` <br> Country code gag list<br><br>
+` !gagccdel <lre or *> ` <br> Delete country code gag<br><br>
+<br><br>
+` !userinfo <nick> ` <br> User information<br><br>
+` !ipinfo <ip> ` <br> IP information<br><br>
+` !ulog <type> <string> <lines> ` <br> Search in user log<br><br>
+` !seen <type> <text> ` <br> http://www.te-home.net/?do=hublist user lookup<br><br>
+<br><br>
+` !votekickdel <nick> ` <br> Clear kick votes for user<br><br>
+` !votekicklist ` <br> Vote kick list<br><br>
+<br><br>
+` !dropip <ip> ` <br> Drop users with IP<br><br>
+` !oldclean <type> <days or *> [class] ` <br> Clean up tables<br><br>
+` !readlog <file> <lines> ` <br> Read hub logs<br><br>
+` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
+<br><br>
+  !rename <real> <nick> ` <br> Force custom nick for user<br><br>
+` !custdel <nick> ` <br> Delete custom nick<br><br>
+<br><br>
+` !regname <nick> <nick> ` <br> Change nick of a registered user<br><br>
+` !reglist <class> <offset> ` <br> List of registered users by class<br><br>
+` !regfind <nick> ` <br> Search in registered users list<br><br>
+` !regstats ` <br> Registered users list statistics<br><br>
+<br><br>
+` !nopmadd <nick> <action> <maxclass> <reason> ` <br> Add blocked PM entry<br><br>
+` !nopmlist ` <br> List of blocked PM entries<br><br>
+` !nopmdel <nick> ` <br> Delete blocked PM entry<br><br>
+` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
+` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
+` !authlist ` <br> IP authorization list<br><br>
+` !authdel <identifier> ` <br> Delete authorization entry<br><br>
+<br><br>
+` !myoprank ` <br> Your operator rank<br><br>
+` !ranexadd <nick> ` <br> Add rank exception<br><br>
+` !ranexlist ` <br> Rank exception list<br><br>
+` !ranexdel <nick> ` <br> Delete rank exception<br><br>
+` !randel <type> <value> ` <br> Remove user or word from rank list<br><br>
+` !ranclean <type> <limit> ` <br> Clean up ranks<br><br>
+<br><br>
 `+mychatrank - Your chat rank`<br>
 `+mysharerank - Your share rank`<br>
 `+chatranks - Top 25 chat rankers`<br>
