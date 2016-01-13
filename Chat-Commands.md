@@ -30,9 +30,17 @@
 
 ``` !respexdel <nick or ip> - Delete chat responder exception  ```
 
+### Hub News
+
+``` !newsadd <string> - Add news item ```
+``` !newsdel <date> - Delete news items ```
+
 ### Random Chat
 
-``` ```
+``` !mode <lre> <mode> - Force chat mode for user ```
+``` !mode - Chat mode user list ```
+``` !say <nick> <message> - Speak from other nick ```
+``` !clear - Clear main chat ```
 
 ### Reminders
 
@@ -47,5 +55,7 @@
 ``` !triglist - Trigger list ```
 ``` !trigdel <identifier> - Delete trigger ```
 
-### 
-``` ```
+### Welcome Messages
+``` !wmforce <type> <nick> [message] - Force welcome message for user ```
+``` !wmlist - Welcome message list ```
+``` !wmdel <nick> - Delete user and his welcome messages ```
