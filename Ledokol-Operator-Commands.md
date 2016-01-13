@@ -1,31 +1,32 @@
 # Ledokol Operator Commands<br>
+### AntiSpam
 ` !antiadd <lre> <priority> <action> <flags> ` : Add antispam entry<br>
 ` !antilist ` : Antispam list<br>
 ` !antidel <lre> ` : Delete antispam entry<br>
 ` !antiexadd <lre> ` : Add antispam exception entry<br>
 ` !antiexlist ` : Antispam exception list<br>
 ` !antiexdel <lre> ` : Delete antispam exception entry<br>
-<br>
+### Search Filters
 ` !sefiadd <lre> <priority> <action> <type> ` : Add search filter<br>
 ` !sefilist ` : Search filter list<br>
 ` !sefidel <lre> ` : Delete search filter<br>
 ` !sefiexadd <lre> ` : Add search filter exception entry<br>
 ` !sefiexlist ` : Search filter exception list<br>
 ` !sefiexdel <lre> ` : Delete search filter exception entry<br>
-<br>
+### MyInfo Filters
 ` !myinfadd <type> <"lre"> ["time"] ["note"] ` : Add MyINFO entry<br>
 ` !myinflist <type> ` : MyINFO list<br>
 ` !myinfdel <type> <lre> ` : Delete MyINFO entry<br>
-<br>
+### Protection??
 ` !protadd <lre> ` : Add protection entry<br>
 ` !protlist ` : Protection list<br>
 ` !protdel <lre> ` : Delete protection entry<br>
-<br>
+### IP Authorization
 ` !authadd <nick> <lre> ` : Add IP authorization entry<br>
 ` !authmod <identifier> <lre> ` : Modify IP authorization entry<br>
 ` !authlist ` : IP authorization list<br>
 ` !authdel <identifier> ` : Delete authorization entry<br>
-<br>
+###  Ranks
 ` !myoprank ` : Your operator rank<br>
 ` !ranexadd <nick> ` : Add rank exception<br>
 ` !ranexlist ` : Rank exception list<br>
