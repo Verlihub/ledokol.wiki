@@ -6,7 +6,8 @@
 ## Chat Mode<br>
 ` !mode <lre> <mode> ` <br> Force chat mode for user <br><br>
 * lre = 
-* mode = 
+* mode =
+ 
 ` !mode ` <br> Chat mode user list <br><br>
 ` !say <nick> <message> ` <br> Speak from other nick <br><br>
 ` !clear ` <br> Clear main chat <br><br>
