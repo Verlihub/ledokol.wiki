@@ -1,7 +1,7 @@
 # User Commands
 ## Ledokol Operator User Commands
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br><br>
-` !gagiplist ` <br> IP gag list<br><br><br><br>
+` !gagiplist ` <br> IP gag list<br><br>
 ` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
 ` !gagccadd <lre> <flags> ` <br> Add country code gag<br><br>
 ` !gagcclist ` <br> Country code gag list<br><br>
