@@ -1,5 +1,9 @@
 #Chat Commands<br>
 ## Ledokol Operator Chat Commands<br>
+### Chat History
+` !ophistory <lines> ` <br> Operator chat history<br><br>
+` !histdel <text> ` <br> Delete history messages by text<br><br>
+` !histclean ` <br> Delete all history messages<br><br>
 ### Chat Mode<br>
 ` !mode <lre> <mode> ` <br> Force chat mode for user <br><br>
 ` !mode ` <br> Chat mode user list <br><br>
@@ -22,6 +26,10 @@
 ### Hub News<br>
 ` !newsadd <string> ` <br> Add news item <br><br>
 ` !newsdel <date> ` <br> Delete news items <br><br>
+### Offline Messages
+` !offlist ` <br> List stored offline messages<br><br>
+` !offdel <date> ` <br> Delete offline messages by date<br><br>
+` !offclean ` <br> Delete all offline messages<br><br>
 ### Reminders<br>
 ` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> ` <br> Add reminder ` <br><br>
 `  !remlist ` <br> Reminder list ` <br><br>
@@ -35,4 +43,5 @@
 ` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br><br>
 ` !wmlist ` <br> Welcome message list <br><br>
 ` !wmdel <nick> ` <br> Delete user and his welcome messages <br><br>
+
 ## Ledokol User Chat Commands<br>
