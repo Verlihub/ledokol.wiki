@@ -16,6 +16,9 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
 ## Features
 ### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
 ### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-User-Commands)
+
+***
+
 * [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
  * [Random Chat]()
  * [Chat Responder]()
