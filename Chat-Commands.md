@@ -2,7 +2,7 @@
 
 ## Ledokol Operator Chat Commands
 
-### Random Chat
+### Chat Replacer
 
 ``` !repladd <"lre"> <"replace"> <maxclass> [flags] - Add chat replacer ```
 
@@ -30,11 +30,22 @@
 
 ``` !respexdel <nick or ip> - Delete chat responder exception  ```
 
+### Random Chat
+
+``` ```
+
 ### Reminders
 
-``` ```
+``` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> - Add reminder ``` 
+```  !remlist - Reminder list ``` 
+```  !remshow <identifier> - Reminder preview ``` 
+```  !remdel <identifier> - Delete reminder ```
+
 ### Triggers
 
-``` ```
+``` !trigadd <identifier> <"content"> <minclass> <maxclass> - Add trigger ```
+``` !triglist - Trigger list ```
+``` !trigdel <identifier> - Delete trigger ```
+
 ### 
 ``` ```
