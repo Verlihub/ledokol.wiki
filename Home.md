@@ -16,19 +16,19 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
 ## Features
 
 * [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
- * Random Chat
- * Chat Responder
- * Reminders
- * Triggers
- * 
+ * [Random Chat]()
+ * [Chat Responder]()
+ * [Reminders]()
+ * [Triggers]()
+ * []()
  * 
  * 
  * 
 * [Chatroom Commands](https://github.com/Verlihub/ledokol/wiki/Chatroom-Commands#chatroom-commands)
- * Random Chat
- * Chat Responder
- * Reminders
- * Triggers
+ * [Random Chat]()
+ * [Chat Responder]()
+ * [Reminders]()
+ * [Triggers]()
  * 
  * 
  * 
@@ -57,22 +57,22 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
 
 * [Security Commands](https://github.com/Verlihub/ledokol/wiki/Security-Commands#security-commands)
- * Anti-Advertisement
- * Search Filters
- * MyInfo Filters
- * Exceptions
- * Authorizations
+ * [Anti-Advertisement]()
+ * [Search Filters]()
+ * [MyInfo Filters]()
+ * [Exceptions]()
+ * [Authorizations]()
 
 * [User Commands](https://github.com/Verlihub/ledokol/wiki/User-Commands#user-commands)
- * PM Block
- * 
- * 
- * 
- * 
- * 
- * 
- * 
- * 
+ * [PM Block]()
+ * [User Ranks]()
+ * []()
+ * []()
+ * []()
+ * []()
+ * []()
+ * []()
+ * []()
 
 ## Documentation
 
