@@ -2,8 +2,8 @@
 ## Mute/ Gag User
 ### Gag User
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br>
-* lre = <br>
-* flags = <br>
+* lre = 
+* flags = 
 
 ` !gagiplist ` <br> IP gag list<br><br>
 ` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
@@ -44,16 +44,6 @@
 ` !ranexdel <nick> ` <br> Delete rank exception<br><br>
 ` !randel <type> <value> ` <br> Remove user or word from rank list<br><br>
 ` !ranclean <type> <limit> ` <br> Clean up ranks<br>
-## IP Controls
-### Authorized User IP
-` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
-` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
-` !authlist ` <br> IP authorization list<br><br>
-` !authdel <identifier> ` <br> Delete authorization entry<br>
-### Watch User IP
-` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
-` !ipwatlist ` <br> List of IP watch entries<br><br>
-` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
 # User Commands
 ## User Ranks
 `+mychatrank <br> Your chat rank<br>
