@@ -4,20 +4,26 @@
 ` !histdel <text> ` <br> Delete history messages by text<br><br>
 ` !histclean ` <br> Delete all history messages<br><br>
 ## Chat Mode<br>
-` !mode <lre> <mode> ` <br> Force chat mode for user 
-* lre = 
-* mode =
+` !mode <lre> <mode> ` <br> Force chat mode for user
+
+Variable | Value
+----- | -----
+lre |
+mode |
  
 ` !mode ` <br> Chat mode user list <br><br>
 ` !say <nick> <message> ` <br> Speak from other nick <br><br>
 ` !clear ` <br> Clear main chat <br><br>
 ## Chat Replacer<br>
 ` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer
-* lre =
-* replace =
-* maxclass = 
-* flags = 
 
+Variable | Value
+----- | -----
+lre |
+replace |
+maxclass |
+flags |
+<br>
 ` !repllist ` <br> Chat replacer <br><br>
 ` !repldel <identifier> ` <br> Delete chat replacer
 * identifier = 
