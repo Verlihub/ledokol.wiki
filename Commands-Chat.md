@@ -10,6 +10,7 @@ Variable | Value
 ----- | -----
 lre |
 mode |
+use
  
 ` !mode ` <br> Chat mode user list <br><br>
 ` !say <nick> <message> ` <br> Speak from other nick <br><br>
