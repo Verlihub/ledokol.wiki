@@ -48,7 +48,7 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Exceptions](https://github.com/Verlihub/ledokol/wiki/Commands-Security#protection)
  * [Authorizations]()
 
-* [User Commands](https://github.com/Verlihub/ledokol/wiki/Commands-User#user-commands)
+* [User Commands](https://github.com/Verlihub/ledokol/wiki/Commands-User)
  * [Mute/ Gag User](https://github.com/Verlihub/ledokol/wiki/User-commands#mute-gag-user)
  * [Bans and Kicks](https://github.com/Verlihub/ledokol/wiki/User-commands#bans-and-kicks)
  * [Rename User](https://github.com/Verlihub/ledokol/wiki/User-commands#rename-user)
