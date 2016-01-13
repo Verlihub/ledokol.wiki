@@ -35,7 +35,6 @@
 ` !oldclean <type> <days or *> [class] ` <br> Clean up tables<br><br>
 ` !readlog <file> <lines> ` <br> Read hub logs<br><br>
 ` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
-
-### Experts only<
-` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br><br
+### Experts only
+` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br>
 
