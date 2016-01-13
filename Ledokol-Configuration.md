@@ -1,25 +1,28 @@
 # Ledokol Configuration
-` mincommandclass = 3 ` : <br>
-` minusrcommandclass = 0 ` : <br>
-` commandstopm = 1 ` : <br>
+` mincommandclass = 3 ` : Minimum operator class that can use Ledokol operator commands :: 3, 4, 5 or 10<br>
+` minusrcommandclass = 0 ` : Minimum user class that can use Ledokol user commands :: 0, 1, 2, 3, 4, 5 or 10<br>
+` commandstopm = 1 ` : Ledokol command output destination is PM :: 0 or 1<br>
 <br>
-` scanbelowclass = 2 ` : <br>
-` thirdacttime = 1d ` : <br>
-` seventhacttime =  ` : <br>
-` sixthactaddr = someothergreat.hub:411 ` : <br>
+` scanbelowclass = 2 ` : Class below this will be scanned for different actions that are enabled :: 1, 2, 3, 4, 5 or 10<br>
+` thirdacttime = 1d ` : Temporary ban time for 3'rd action :: #s, #m, #h, #d, #w
+#M or #y where # represents a number<br>
+` seventhacttime =  ` : Temporary ban time for 7'th action :: #s, #m, #h, #d, #w
+#M or #y where # represents a number<br>
+` sixthactaddr = someothergreat.hub:411 ` : Redirect address for 6'th action :: Hub address<br>
 ` ninthactrepmsg = Sorry. I won't be spamming this hub again. ` : <br>
 <br>
-` enableantispam = 1 ` : <br>
-` antispamdebug = 0 ` : <br>
+` enableantispam = 1 ` : Antispam is enabled :: 0 or 1<br>
+` antispamdebug = 0 ` : Antispam is DeBug enabled :: 0 or 1<br>
 ` antibelowclass = 2 ` : <br>
 ` allowspamtoops = 0 ` : <br>
 ` checkcmdspam = 1 ` : <br>
-` antikreason = Spam detected: * ` : <br>
-` antimessage = Your message wasn't sent due to spam detection. Please contact the hub administration if you disagree with this decision. ` : <br>
+` antikreason = Spam detected: * ` : Reason that is used on antispam kick and temporary ban action ::"text"<br>
+` antimessage = Your message wasn't sent due to spam detection. Please contact the hub administration if you disagree with this decision. ` : Message that appears to user on spam occurrence :: Text<br>
 <br>
-` enablesearfilt = 1 ` : <br>
-` sefireason = Forbidden search request detected: * ` : <br>
-` searfiltmsg = Your search request is forbidden and therefore discarded: * ` : <br>
+` enablesearfilt = 1 ` : Search filter is enabled :: 0 or 1<br>
+` sefireason = Forbidden search request detected: * ` : Reason that is used on search filter kick and temporary ban
+action<br>
+` searfiltmsg = Your search request is forbidden and therefore discarded: * ` : Message that appears on filtered search<br>
 <br>
 ` avsearchint = 30 ` : <br>
 ` avfilediff = 256 ` : <br>
@@ -114,7 +117,7 @@
 ` regnewpubmsgadmin =  Welcome our New Member: <nick>` : <br>
 ` regnewpubmsgmaster =  Welcome our New Member: <nick>` : <br>
 <br>
-` regkickaction = 1 ` : <br>
+` regkickaction = 1 ` : Action on kick of registered user :: 0, 1 or 2<br>
 ` regmechatcnt = 0 ` : <br>
 ` regmeuptime = 0.5 ` : <br>
 ` searchuptime = 0 ` : <br>
