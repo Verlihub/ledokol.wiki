@@ -20,7 +20,7 @@
 ` !readlog <file> <lines> ` <br> Read hub logs<br><br>
 ` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
 ## Custom UserName
-  !rename <real> <nick> ` <br> Force custom nick for user<br><br>
+` !rename <real> <nick> ` <br> Force custom nick for user<br><br>
 ` !custdel <nick> ` <br> Delete custom nick<br><br>
 ## Rename User
 ` !regname <nick> <nick> ` <br> Change nick of a registered user<br><br>
