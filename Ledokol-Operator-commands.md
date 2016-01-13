@@ -134,7 +134,7 @@
 ` !userinfo <nick> ` : User information<br>
 ` !ipinfo <ip> ` : IP information<br>
 ` !ulog <type> <string> <lines> ` : Search in user log<br>
-` !seen <type> <text> ` : http://www.te` :home.net/?do=hublist user lookup<br>
+` !seen <type> <text> ` : http://www.te-home.net/?do=hublist user lookup<br>
 <br>
 ` !votekickdel <nick> ` : Clear kick votes for user<br>
 ` !votekicklist ` : Vote kick list<br>
