@@ -42,13 +42,11 @@
 ` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br><br>
 ` !wmlist ` <br> Welcome message list <br><br>
 ` !wmdel <nick> ` <br> Delete user and his welcome messages <br><br>
-# Releases
+## Releases
 ` !reladd <"name"> <"category"> [tth] ` <br> Add new release<br><br>
 ` !reldel <type> <name> ` <br> Delete releases<br><br>
 ` !rellist <type> <lines> [category or publisher] ` <br> List of available releases<br><br>
 ` !relfind <name> ` <br> Find release by name or category<br><br>
-<br><br>
-
 # Ledokol User Chat Commands<br>
 ` +mode <mode> ` <br> Set your chat mode<br><br>
 ` +offmsg <nick> <message> ` <br> Offline message to user<br><br>
