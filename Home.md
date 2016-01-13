@@ -30,29 +30,15 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Reminders](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#reminders)
  * [Triggers](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#triggers)
  * [Welcome Messages](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#welcome-messages)
- * 
- * 
-* [Chatroom Commands](https://github.com/Verlihub/ledokol/wiki/Chatroom-Commands#chatroom-commands)
- * [Random Chat]()
- * [Chat Responder]()
- * [Reminders]()
- * [Triggers]()
- * 
- * 
- * 
- * 
+ * [User Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#welcome-messages)
 
 * [Hub Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#hub-commands)
- * [Notification Controls](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
- * 
- * 
- * 
- * 
- * 
- * 
- * 
- * 
- * 
+ * [Right Click Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
+ * [Custom Script Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#custom-script-commands)
+ * [Friendly Hubs](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#friendly-hubs)
+ * [Antivirus Control](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#antivirus-control)
+ * [Ledokol Controls](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#ledokol-controls)
+ * [Tables](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#tables)
 
 * [Security Commands](https://github.com/Verlihub/ledokol/wiki/Security-Commands#security-commands)
  * [Anti-Advertisement]()
