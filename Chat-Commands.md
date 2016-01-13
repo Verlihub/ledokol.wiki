@@ -12,9 +12,14 @@
 ` !say <nick> <message> ` <br> Speak from other nick <br><br>
 ` !clear ` <br> Clear main chat <br><br>
 ## Chat Replacer<br>
-` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer <br><br>
+` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer
+* lre =
+* replace =
+* maxclass = 
+* flags = 
 ` !repllist ` <br> Chat replacer <br><br>
-` !repldel <identifier> ` <br> Delete chat replacer <br><br>
+` !repldel <identifier> ` <br> Delete chat replacer
+* identifier = 
 ` !replexadd <nick or ip> ` <br> Add chat replacer exception <br><br>
 ` !replexlist ` <br> Chat replacer exception list <br><br>
 ` !replexdel <nick or ip> ` <br> Delete chat replacer exception <br><br>
