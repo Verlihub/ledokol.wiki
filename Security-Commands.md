@@ -21,3 +21,13 @@
 ` !protadd <lre> ` <br> Add protection entry<br><br>
 ` !protlist ` <br> Protection list<br><br>
 ` !protdel <lre> ` <br> Delete protection entry
+## IP Controls
+### Authorized User IP
+` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
+` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
+` !authlist ` <br> IP authorization list<br><br>
+` !authdel <identifier> ` <br> Delete authorization entry<br>
+### Watch User IP
+` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
+` !ipwatlist ` <br> List of IP watch entries<br><br>
+` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
