@@ -1,15 +1,18 @@
 # Ledokol Operator User Commands
-` !gagipadd <lre> <flags> ` <br> Add IP gag<br><br>
+## Mute/ Gag User
+### Gag User
+` !gagipadd <lre> <flags> ` <br> Add IP gag<br>
+*<lre> =<br>
+*<flags> =<br>
 ` !gagiplist ` <br> IP gag list<br><br>
 ` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
 ` !gagccadd <lre> <flags> ` <br> Add country code gag<br><br>
 ` !gagcclist ` <br> Country code gag list<br><br>
 ` !gagccdel <lre or *> ` <br> Delete country code gag<br><br>
-## User Info
-` !userinfo <nick> ` <br> User information<br><br>
-` !ipinfo <ip> ` <br> IP information<br><br>
-` !ulog <type> <string> <lines> ` <br> Search in user log<br><br>
-` !seen <type> <text> ` <br> http://www.te-home.net/?do=hublist user lookup<br><br>
+### Private Message Gag
+` !nopmadd <nick> <action> <maxclass> <reason> ` <br> Add blocked PM entry<br><br>
+` !nopmlist ` <br> List of blocked PM entries<br><br>
+` !nopmdel <nick> ` <br> Delete blocked PM entry<br>
 ## Bans and Kicks
 ### Hard Bans
 ` !hban <lre> <"reason"> ` <br> Add hard IP ban entry<br><br>
@@ -27,23 +30,26 @@
 ` !reglist <class> <offset> ` <br> List of registered users by class<br><br>
 ` !regfind <nick> ` <br> Search in registered users list<br><br>
 ` !regstats ` <br> Registered users list statistics<br>
-## Private Message Blocks
-` !nopmadd <nick> <action> <maxclass> <reason> ` <br> Add blocked PM entry<br><br>
-` !nopmlist ` <br> List of blocked PM entries<br><br>
-` !nopmdel <nick> ` <br> Delete blocked PM entry<br>
-## Authorized User IP
-` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
-` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
-` !authlist ` <br> IP authorization list<br><br>
-` !authdel <identifier> ` <br> Delete authorization entry<br>
-## User Ranks
+## User Information
+### User Info
+` !userinfo <nick> ` <br> User information<br><br>
+` !ipinfo <ip> ` <br> IP information<br><br>
+` !ulog <type> <string> <lines> ` <br> Search in user log<br><br>
+` !seen <type> <text> ` <br> http://www.te-home.net/?do=hublist user lookup<br><br>
+### User Ranks
 ` !myoprank ` <br> Your operator rank<br><br>
 ` !ranexadd <nick> ` <br> Add rank exception<br><br>
 ` !ranexlist ` <br> Rank exception list<br><br>
 ` !ranexdel <nick> ` <br> Delete rank exception<br><br>
 ` !randel <type> <value> ` <br> Remove user or word from rank list<br><br>
 ` !ranclean <type> <limit> ` <br> Clean up ranks<br>
-## Watch User IP
+## IP Controls
+### Authorized User IP
+` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
+` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
+` !authlist ` <br> IP authorization list<br><br>
+` !authdel <identifier> ` <br> Delete authorization entry<br>
+### Watch User IP
 ` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
 ` !ipwatlist ` <br> List of IP watch entries<br><br>
 ` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
