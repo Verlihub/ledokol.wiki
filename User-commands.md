@@ -45,36 +45,37 @@
 ` !ranclean <type> <limit> ` <br> Clean up ranks<br><br>
 # Ledokol User Commands
 ## User Ranks
-`+mychatrank - Your chat rank`<br>
-`+mysharerank - Your share rank`<br>
-`+chatranks - Top 25 chat rankers`<br>
-`+shareranks - Top 25 share rankers`<br>
-`+opranks - Top 25 operator rankers`<br>
-`+searranks - Top 25 search requests`<br>
-`+wordranks - Top 25 used words`<br>
-`+cclive - Live user location statistics by country`<br>
-`+citylive <cc> - Live user location statistics by city`<br>
-`+cchist - All time user location statistics`<br>
-## Releases
-`+reladd <"name"> <"category"> [tth] - Add new release`<br>
-`+reldel <type> <name> - Delete releases`<br>
-`+rellist <type> <lines> [category or publisher] - List of available releases`<br>
-`+relfind <name> - Find release by name or category`<br>
-
-`+wmset <type> [message] - Set your welcome message`<br>
-`+wmshow - Show your welcome messages`<br>
-
-`+nick [nick] - Set custom nick for yourself`<br>
-`+realnick <nick> - Get user's real nick`<br>
-`+custlist - Custom nick list`<br>
-
-`+history <lines> - Main chat history`<br>
-`+myhistory <lines> - Your main chat history`<br>
-
-`+votekick <nick> - Vote for user to be kicked`<br>
-`+mode <mode> - Set your chat mode`<br>
-`+offmsg <nick> <message> - Offline message to user`<br>
-`+calculate <equation> - Calculate an equation`<br>
-`+news <lines> - Read hub news`<br>
-`+showtopic - Current topic`<br>
-`+showhubs - Show friendly hubs`
+`+mychatrank <br> Your chat rank<br>
+`+mysharerank <br> Your share rank<br>
+`+chatranks <br> Top 25 chat rankers<br>
+`+shareranks <br> Top 25 share rankers<br>
+`+opranks <br> Top 25 operator rankers<br>
+`+searranks <br> Top 25 search requests<br>
+`+wordranks <br> Top 25 used words<br>
+`+cclive <br> Live user location statistics by country<br>
+`+citylive <cc> <br> Live user location statistics by city<br>
+`+cchist <br> All time user location statistics<br>
+## Releases List
+`+reladd <"name"> <"category"> [tth] <br> Add new release<br>
+`+reldel <type> <name> <br> Delete releases<br>
+`+rellist <type> <lines> [category or publisher] <br> List of available releases<br>
+`+relfind <name> <br> Find release by name or category<br>
+## User Messages
+`+wmset <type> [message] <br> Set your welcome message<br>
+`+wmshow <br> Show your welcome messages<br>
+`+offmsg <nick> <message> <br> Offline message to user<br>
+## User Custom Nicks
+`+nick [nick] <br> Set custom nick for yourself<br>
+`+realnick <nick> <br> Get user's real nick<br>
+`+custlist <br> Custom nick list<br>
+## History
+`+history <lines> <br> Main chat history<br>
+`+myhistory <lines> <br> Your main chat history<br>
+## Other User Commands
+`+votekick <nick> <br> Vote for user to be kicked<br>
+`+mode <mode> <br> Set your chat mode<br>
+`+calculate <equation> <br> Calculate an equation<br>
+## Hub Information
+`+news <lines> <br> Read hub news<br>
+`+showtopic <br> Current topic<br>
+`+showhubs <br> Show friendly hubs`
