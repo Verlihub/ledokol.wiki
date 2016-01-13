@@ -1,260 +1,260 @@
 # Ledokol Configuration
-
- [::] mincommandclass = 3
- [::] minusrcommandclass = 0
- [::] commandstopm = 1
-
- [::] scanbelowclass = 2
- [::] thirdacttime = 1d
- [::] seventhacttime = 
- [::] sixthactaddr = someothergreat.hub:411
- [::] ninthactrepmsg = Sorry. I won't be spamming this hub again.
-
- [::] enableantispam = 1
- [::] antispamdebug = 0
- [::] antibelowclass = 2
- [::] allowspamtoops = 0
- [::] checkcmdspam = 1
- [::] antikreason = Spam detected: *
- [::] antimessage = Your message wasn't sent due to spam detection. Please contact the hub administration if you disagree with this decision.
-
- [::] enablesearfilt = 1
- [::] sefireason = Forbidden search request detected: *
- [::] searfiltmsg = Your search request is forbidden and therefore discarded: *
-
- [::] avsearchint = 30
- [::] avfilediff = 256
- [::] avfilecount = 30
- [::] avuserfree = 180
- [::] avfeedverb = 2
- [::] avsendtodb = 1
- [::] avdbloadint = 30
- [::] avrandrequest = 1
- [::] avsearservaddr = 
- [::] avsearservport = 4112
- [::] avdetaction = 1
- [::] avkicktext = Virus spreaders are not welcome here _ban_30d
-
- [::] classnotianti = 3
- [::] classnotiex = 3
- [::] classnotisefi = 3
- [::] classnotiav = 3
- [::] classnotimich = 3
- [::] classnotiflood = 3
- [::] classnotigagip = 3
- [::] classnoticom = 5
- [::] classnotisay = 3
- [::] classnotirepl = 3
- [::] classnotikick = 3
- [::] classnotiban = 3
- [::] classnotireg = 3
- [::] classnoticonfig = 5
- [::] classnotiredir = 5
- [::] classnotibadctm = 11
- [::] classnotiunk = 3
- [::] classnotioff = 3
- [::] classnotiledoact = 5
- [::] classnotiprotoflood = 3
- [::] classnotiauth = 3
- [::] classnotiwelcome = 3
- [::] classnotibotpm = 3
- [::] classnotihardban = 3
- [::] classnotiipwatch = 10
- [::] classnotiblist = 3
- [::] classnoticust = 0
- [::] classnotipeakuc = 0
- [::] classnotipeakts = 0
-
- [::] micheck = 1
- [::] micallall = 0
- [::] michnick = 1
- [::] michdesc = 0
- [::] michtag = 1
- [::] michconn = 0
- [::] michemail = 1
- [::] michshare = 0
- [::] michip = 0
- [::] michcc = 0
- [::] michdns = 0
- [::] michsup = 0
- [::] michver = 0
- [::] michfakenum = 0
- [::] michfakediv = 0
- [::] michclone = 1
- [::] michsameip = 1
- [::] minickmessage = Forbidden nick detected: *
- [::] midescmessage = Forbidden description detected: *
- [::] mitagmessage = Forbidden tag detected: *
- [::] miconnmessage = Forbidden connection type detected: *
- [::] miemailmessage = Forbidden email detected: *
- [::] misharemessage = Forbidden share size detected: *
- [::] miipmessage = Forbidden IP address detected: *
- [::] miccmessage = Forbidden country code detected: *
- [::] midnsmessage = Forbidden DNS detected: *
- [::] misupmessage = Forbidden client supports detected: *
- [::] mivermessage = Forbidden NMDC version detected: *
- [::] mifakemessage = Fake share detected: *
- [::] miclonemessage = Clone of yourself detected: *
- [::] misameipmessage = Connection from same IP detected: *
- [::] mitbantime = 3h
- [::] miclonekicktime = 30m
-
- [::] kickunkusers = 0
- [::] unkbeforelogin = 0
- [::] unktbantime = 3h
- [::] unkkickreason = Unknown protocol command detected from your client: *
-
- [::] authrunning = 0
- [::] authmessage = Your IP doesn't match the authorization IP set for your nick.
-
- [::] regnewpubenable = 1
- [::] regnewpubmsgreg = Fire a Bowl and Welcome our New 420 Member: <nick>
- [::] regnewpubmsgvip = 
- [::] regnewpubmsgop = 
- [::] regnewpubmsgcheef = 
- [::] regnewpubmsgadmin = 
- [::] regnewpubmsgmaster = 
-
- [::] regkickaction = 1
- [::] regmechatcnt = 0
- [::] regmeuptime = 0.5
- [::] searchuptime = 0
- [::] searuptimeact = 0
- [::] showuseruptime = 1
-
- [::] custnickclass = 3
- [::] custlistclass = 0
- [::] custmaxlen = 64
- [::] savecustnicks = 1
-
- [::] opkeyclass = 11
- [::] opkeyshare = 0
- [::] opkeyself = 11
-
- [::] enablevipkick = 0
- [::] votekickclass = 11
- [::] votekickcount = 5
-
- [::] reluseclass = 0
- [::] relmodclass = 3
- [::] welcomeclass = 3
- [::] offmsgclass = 3
- [::] mchistclass = 0
- [::] chatmodeclass = 3
- [::] sayclass = 3
- [::] clearclass = 3
-
- [::] chatrunning = 1
- [::] ccroomrunning = 0
- [::] ccroomstyle = # <cc>
- [::] ccroomautocls = 3
- [::] ccroommancls = 3
- [::] roomusernotify = 1
- [::] chathistlimit = 300
- [::] chathistbotmsg = 1
- [::] chathistipclass = 11
-
- [::] remrunning = 1
- [::] trigrunning = 0
- [::] replrunning = 1
- [::] replprotect = 0
- [::] resprunning = 1
- [::] respdelay = 1
-
- [::] newsclass = 0
- [::] newsautolines = 0
-
- [::] chatrankclass = 1
- [::] sharerankclass = 1
- [::] shareranmin = 500
- [::] oprankclass = 3
- [::] searrankclass = 3
- [::] wordrankclass = 3
- [::] wordranmin = 5
- [::] wordranmax = 25
- [::] ranklimit = 25
- [::] ccstatsclass = 0
- [::] savecchistory = 0
-
- [::] histlimit = 500
- [::] histbotmsg = 1
- [::] histautolines = 15
- [::] ophistautolines = 0
- [::] histautolinemax = 256
- [::] histautonewlinedel = 1
- [::] histshowipclass = 5
-
- [::] autoupdcheck = 24
- [::] addspecialver = 0
- [::] addledobot = 0
- [::] ledobotnick = # Ledokol
- [::] ledobotmail = 
- [::] ledobotsize = -1
-
- [::] useextrafeed = 0
- [::] extrafeednick = # Feed
-
- [::] timebotint = 0
- [::] timebotnick = # %d/%m %H:%M
- [::] fasttimebot = 0
-
- [::] srvtimediff = 0
- [::] longdateformat = %Y-%m-%d
- [::] dateformat = %d/%m
- [::] timeformat = %H:%M
- [::] shrtuptimefmt = %s:%s:%s:%s:%s
-
- [::] statscollint = 0
- [::] userrecmsg = New user record since <shortdate>: <old> -> <new>
- [::] sharerecmsg = New share record since <shortdate>: <old> -> <new>
-
- [::] rolltopicint = 0
- [::] rolltopicspace = 5
- [::] showtopicowner = 1
-
- [::] chatantiflood = 1
- [::] chatfloodallcount = 15
- [::] chatfloodallint = 10
- [::] chatfloodonecount = 10
- [::] chatfloodoneint = 120
- [::] chatfloodcount = 10
- [::] chatfloodint = 5
- [::] chatfloodaction = 0
- [::] chatfloodcmdgag = 0
- [::] ipconantiflint = 0
- [::] enablehardban = 0
- [::] useblacklist = 0
-
- [::] protofloodctmcnt = 0
- [::] protofloodctmint = 10
- [::] protofloodctmact = 0
-
- [::] enableuserlog = 1
- [::] ulogautoclean = 30
- [::] logallmyinfos = 1
- [::] enableipwatch = 1
-
- [::] chatcodeon = 0
- [::] chatcodeflag = 0
- [::] codemaxclass = 2
- [::] codelength = 4
- [::] codecharlist = AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz123456789
- [::] codecharsep = 
- [::] codetext = Please specify chat security code: <code>
- [::] pmminclass = 0
-
- [::] ctmminclass = 1
- [::] ctmmsginterval = 300
- [::] ctmblockmsg = You aren't allowed to connect to other users.
-
- [::] instusermenu = 0
- [::] instrcmenu = 0
- [::] usermenuname = .:: Ledokol menu
- [::] enablecmdlog = 1
-
- [::] funrandomchat = 0
- [::] useripsupport = 1
- [::] useripinchat = 0
- [::] tolowcharcase = 0
- [::] translitmode = 0
- [::] langfileprefix = 
+` mincommandclass = 3 `- <br>
+` minusrcommandclass = 0 `- <br>
+` commandstopm = 1 `- <br>
+<br>
+` scanbelowclass = 2 `- <br>
+` thirdacttime = 1d `- <br>
+` seventhacttime =  `- <br>
+` sixthactaddr = someothergreat.hub:411 `- <br>
+` ninthactrepmsg = Sorry. I won't be spamming this hub again. `- <br>
+<br>
+` enableantispam = 1 `- <br>
+` antispamdebug = 0 `- <br>
+` antibelowclass = 2 `- <br>
+` allowspamtoops = 0 `- <br>
+` checkcmdspam = 1 `- <br>
+` antikreason = Spam detected: * `- <br>
+` antimessage = Your message wasn't sent due to spam detection. Please contact the hub administration if you disagree with this decision. `- <br>
+<br>
+` enablesearfilt = 1 `- <br>
+` sefireason = Forbidden search request detected: * `- <br>
+` searfiltmsg = Your search request is forbidden and therefore discarded: * `- <br>
+<br>
+` avsearchint = 30 `- <br>
+` avfilediff = 256 `- <br>
+` avfilecount = 30 `- <br>
+` avuserfree = 180 `- <br>
+` avfeedverb = 2 `- <br>
+` avsendtodb = 1 `- <br>
+` avdbloadint = 30 `- <br>
+` avrandrequest = 1 `- <br>
+` avsearservaddr =  `- <br>
+` avsearservport = 4112 `- <br>
+` avdetaction = 1 `- <br>
+` avkicktext = Virus spreaders are not welcome here _ban_30d `- <br>
+<br>
+` classnotianti = 3 `- <br>
+` classnotiex = 3 `- <br>
+` classnotisefi = 3 `- <br>
+` classnotiav = 3 `- <br>
+` classnotimich = 3 `- <br>
+` classnotiflood = 3 `- <br>
+` classnotigagip = 3 `- <br>
+` classnoticom = 5 `- <br>
+` classnotisay = 3 `- <br>
+` classnotirepl = 3 `- <br>
+` classnotikick = 3 `- <br>
+` classnotiban = 3 `- <br>
+` classnotireg = 3 `- <br>
+` classnoticonfig = 5 `- <br>
+` classnotiredir = 5 `- <br>
+` classnotibadctm = 11 `- <br>
+` classnotiunk = 3 `- <br>
+` classnotioff = 3 `- <br>
+` classnotiledoact = 5 `- <br>
+` classnotiprotoflood = 3 `- <br>
+` classnotiauth = 3 `- <br>
+` classnotiwelcome = 3 `- <br>
+` classnotibotpm = 3 `- <br>
+` classnotihardban = 3 `- <br>
+` classnotiipwatch = 10 `- <br>
+` classnotiblist = 3 `- <br>
+` classnoticust = 0 `- <br>
+` classnotipeakuc = 0 `- <br>
+` classnotipeakts = 0 `- <br>
+<br>
+` micheck = 1 `- <br>
+` micallall = 0 `- <br>
+` michnick = 1 `- <br>
+` michdesc = 0 `- <br>
+` michtag = 1 `- <br>
+` michconn = 0 `- <br>
+` michemail = 1 `- <br>
+` michshare = 0 `- <br>
+` michip = 0 `- <br>
+` michcc = 0 `- <br>
+` michdns = 0 `- <br>
+` michsup = 0 `- <br>
+` michver = 0 `- <br>
+` michfakenum = 0 `- <br>
+` michfakediv = 0 `- <br>
+` michclone = 1 `- <br>
+` michsameip = 1 `- <br>
+` minickmessage = Forbidden nick detected: * `- <br>
+` midescmessage = Forbidden description detected: * `- <br>
+` mitagmessage = Forbidden tag detected: * `- <br>
+` miconnmessage = Forbidden connection type detected: * `- <br>
+` miemailmessage = Forbidden email detected: * `- <br>
+` misharemessage = Forbidden share size detected: * `- <br>
+` miipmessage = Forbidden IP address detected: * `- <br>
+` miccmessage = Forbidden country code detected: * `- <br>
+` midnsmessage = Forbidden DNS detected: * `- <br>
+` misupmessage = Forbidden client supports detected: * `- <br>
+` mivermessage = Forbidden NMDC version detected: * `- <br>
+` mifakemessage = Fake share detected: * `- <br>
+` miclonemessage = Clone of yourself detected: * `- <br>
+` misameipmessage = Connection from same IP detected: * `- <br>
+` mitbantime = 3h `- <br>
+` miclonekicktime = 30m `- <br>
+<br>
+` kickunkusers = 0 `- <br>
+` unkbeforelogin = 0 `- <br>
+` unktbantime = 3h `- <br>
+` unkkickreason = Unknown protocol command detected from your client: * `- <br>
+<br>
+` authrunning = 0 `- <br>
+` authmessage = Your IP doesn't match the authorization IP set for your nick. `- <br>
+<br>
+` regnewpubenable = 1 `- <br>
+` regnewpubmsgreg = Fire a Bowl and Welcome our New 420 Member: <nick> `- <br>
+` regnewpubmsgvip =  `- <br>
+` regnewpubmsgop =  `- <br>
+` regnewpubmsgcheef =  `- <br>
+` regnewpubmsgadmin =  `- <br>
+` regnewpubmsgmaster =  `- <br>
+<br>
+` regkickaction = 1 `- <br>
+` regmechatcnt = 0 `- <br>
+` regmeuptime = 0.5 `- <br>
+` searchuptime = 0 `- <br>
+` searuptimeact = 0 `- <br>
+` showuseruptime = 1 `- <br>
+<br>
+` custnickclass = 3 `- <br>
+` custlistclass = 0 `- <br>
+` custmaxlen = 64 `- <br>
+` savecustnicks = 1 `- <br>
+<br>
+` opkeyclass = 11 `- <br>
+` opkeyshare = 0 `- <br>
+` opkeyself = 11 `- <br>
+<br>
+` enablevipkick = 0 `- <br>
+` votekickclass = 11 `- <br>
+` votekickcount = 5 `- <br>
+<br>
+` reluseclass = 0 `- <br>
+` relmodclass = 3 `- <br>
+` welcomeclass = 3 `- <br>
+` offmsgclass = 3 `- <br>
+` mchistclass = 0 `- <br>
+` chatmodeclass = 3 `- <br>
+` sayclass = 3 `- <br>
+` clearclass = 3 `- <br>
+<br>
+` chatrunning = 1 `- <br>
+` ccroomrunning = 0 `- <br>
+` ccroomstyle = # <cc> `- <br>
+` ccroomautocls = 3 `- <br>
+` ccroommancls = 3 `- <br>
+` roomusernotify = 1 `- <br>
+` chathistlimit = 300 `- <br>
+` chathistbotmsg = 1 `- <br>
+` chathistipclass = 11 `- <br>
+<br>
+` remrunning = 1 `- <br>
+` trigrunning = 0 `- <br>
+` replrunning = 1 `- <br>
+` replprotect = 0 `- <br>
+` resprunning = 1 `- <br>
+` respdelay = 1 `- <br>
+<br>
+` newsclass = 0 `- <br>
+` newsautolines = 0 `- <br>
+<br>
+` chatrankclass = 1 `- <br>
+` sharerankclass = 1 `- <br>
+` shareranmin = 500 `- <br>
+` oprankclass = 3 `- <br>
+` searrankclass = 3 `- <br>
+` wordrankclass = 3 `- <br>
+` wordranmin = 5 `- <br>
+` wordranmax = 25 `- <br>
+` ranklimit = 25 `- <br>
+` ccstatsclass = 0 `- <br>
+` savecchistory = 0 `- <br>
+<br>
+` histlimit = 500 `- <br>
+` histbotmsg = 1 `- <br>
+` histautolines = 15 `- <br>
+` ophistautolines = 0 `- <br>
+` histautolinemax = 256 `- <br>
+` histautonewlinedel = 1 `- <br>
+` histshowipclass = 5 `- <br>
+<br>
+` autoupdcheck = 24 `- <br>
+` addspecialver = 0 `- <br>
+` addledobot = 0 `- <br>
+` ledobotnick = # Ledokol `- <br>
+` ledobotmail =  `- <br>
+` ledobotsize = -1 `- <br>
+<br>
+` useextrafeed = 0 `- <br>
+` extrafeednick = # Feed `- <br>
+<br>
+` timebotint = 0 `- <br>
+` timebotnick = # %d/%m %H:%M `- <br>
+` fasttimebot = 0 `- <br>
+<br>
+` srvtimediff = 0 `- <br>
+` longdateformat = %Y-%m-%d `- <br>
+` dateformat = %d/%m `- <br>
+` timeformat = %H:%M `- <br>
+` shrtuptimefmt = %s:%s:%s:%s:%s `- <br>
+<br>
+` statscollint = 0 `- <br>
+` userrecmsg = New user record since <shortdate>: <old> -> <new> `- <br>
+` sharerecmsg = New share record since <shortdate>: <old> -> <new> `- <br>
+<br>
+` rolltopicint = 0 `- <br>
+` rolltopicspace = 5 `- <br>
+` showtopicowner = 1 `- <br>
+<br>
+` chatantiflood = 1 `- <br>
+` chatfloodallcount = 15 `- <br>
+` chatfloodallint = 10 `- <br>
+` chatfloodonecount = 10 `- <br>
+` chatfloodoneint = 120 `- <br>
+` chatfloodcount = 10 `- <br>
+` chatfloodint = 5 `- <br>
+` chatfloodaction = 0 `- <br>
+` chatfloodcmdgag = 0 `- <br>
+` ipconantiflint = 0 `- <br>
+` enablehardban = 0 `- <br>
+` useblacklist = 0 `- <br>
+<br>
+` protofloodctmcnt = 0 `- <br>
+` protofloodctmint = 10 `- <br>
+` protofloodctmact = 0 `- <br>
+<br>
+` enableuserlog = 1 `- <br>
+` ulogautoclean = 30 `- <br>
+` logallmyinfos = 1 `- <br>
+` enableipwatch = 1 `- <br>
+<br>
+` chatcodeon = 0 `- <br>
+` chatcodeflag = 0 `- <br>
+` codemaxclass = 2 `- <br>
+` codelength = 4 `- <br>
+` codecharlist = AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz123456789 `- <br>
+` codecharsep =  `- <br>
+` codetext = Please specify chat security code: <code> `- <br>
+` pmminclass = 0 `- <br>
+<br>
+` ctmminclass = 1 `- <br>
+` ctmmsginterval = 300 `- <br>
+` ctmblockmsg = You aren't allowed to connect to other users. `- <br>
+<br>
+` instusermenu = 0 `- <br>
+` instrcmenu = 0 `- <br>
+` usermenuname = .:: Ledokol menu `- <br>
+` enablecmdlog = 1 `- <br>
+<br>
+` funrandomchat = 0 `- <br>
+` useripsupport = 1 `- <br>
+` useripinchat = 0 `- <br>
+` tolowcharcase = 0 `- <br>
+` translitmode = 0 `- <br>
+` langfileprefix =  `- <br>
+<br>
