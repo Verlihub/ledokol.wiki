@@ -17,14 +17,20 @@
 * replace =
 * maxclass = 
 * flags = 
+
 ` !repllist ` <br> Chat replacer <br><br>
 ` !repldel <identifier> ` <br> Delete chat replacer
 * identifier = 
+
 ` !replexadd <nick or ip> ` <br> Add chat replacer exception <br><br>
 ` !replexlist ` <br> Chat replacer exception list <br><br>
 ` !replexdel <nick or ip> ` <br> Delete chat replacer exception <br><br>
 ## Chat Responder<br>
-`!respadd <"lre"> <"reply"> <maxclass> ` <br> Add chat responder <br><br>
+` !respadd <"lre"> <"reply"> <maxclass> ` <br> Add chat responder
+* lre =
+* replace =
+* maxclass = 
+
 ` !resplist ` <br> Main chat responder list <br><br>
 ` !respdel <identifier> ` <br> Delete chat responder <br><br>
 ` !respexadd <nick or ip> ` <br> Add chat responder exception <br><br>
