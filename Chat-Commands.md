@@ -1,4 +1,4 @@
-# Ledokol Operator Chat Commands<br>
+# Operator Chat Commands<br>
 ## Chat History
 ` !ophistory <lines> ` <br> Operator chat history<br><br>
 ` !histdel <text> ` <br> Delete history messages by text<br><br>
@@ -47,7 +47,7 @@
 ` !reldel <type> <name> ` <br> Delete releases<br><br>
 ` !rellist <type> <lines> [category or publisher] ` <br> List of available releases<br><br>
 ` !relfind <name> ` <br> Find release by name or category<br><br>
-# Ledokol User Chat Commands<br>
+# User Chat Commands<br>
 ` +mode <mode> ` <br> Set your chat mode<br><br>
 ` +offmsg <nick> <message> ` <br> Offline message to user<br><br>
 ` +calculate <equation> ` <br> Calculate an equation<br><br>
