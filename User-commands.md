@@ -1,104 +1,60 @@
-# Operator User Commands
-` !gagipadd <lre> <flags> ` <br> Add IP gag<br><br>
-` !gagiplist ` <br> IP gag list<br><br>
-` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
-` !gagccadd <lre> <flags> ` <br> Add country code gag<br><br>
-` !gagcclist ` <br> Country code gag list<br><br>
-` !gagccdel <lre or *> ` <br> Delete country code gag<br><br>
-## User Info
-` !userinfo <nick> ` <br> User information<br><br>
-` !ipinfo <ip> ` <br> IP information<br><br>
-` !ulog <type> <string> <lines> ` <br> Search in user log<br><br>
-` !seen <type> <text> ` <br> http://www.te-home.net/?do=hublist user lookup<br><br>
-## Bans and Kicks
-### Hard Bans
-` !hban <lre> <"reason"> ` <br> Add hard IP ban entry<br><br>
-` !hbans ` <br> List of hard IP ban entries<br><br>
-` !hunban <lre> ` <br> Delete hard IP ban entry<br>
-### Vote Kick
-` !votekickdel <nick> ` <br> Clear kick votes for user<br><br>
-` !votekicklist ` <br> Vote kick list<br><br>
-` !votekick <nick> ` <br> Vote for user to be kicked<br><br>
-## Table Functions
-` !dropip <ip> ` <br> Drop users with IP<br><br>
-` !oldclean <type> <days or *> [class] ` <br> Clean up tables<br><br>
-` !readlog <file> <lines> ` <br> Read hub logs<br><br>
-` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
-## Rename User
-### Custom UserName
-` !rename <real> <nick> ` <br> Force custom nick for user<br><br>
-` !custdel <nick> ` <br> Delete custom nick<br>
-` !nick [nick] ` <br> Set custom nick for yourself<br><br>
-` !realnick <nick> ` <br> Get user's real nick<br><br>
-` !custlist ` <br> Custom nick list<br><br>
-### Rename User
-` !regname <nick> <nick> ` <br> Change nick of a registered user<br><br>
-` !reglist <class> <offset> ` <br> List of registered users by class<br><br>
-` !regfind <nick> ` <br> Search in registered users list<br><br>
-` !regstats ` <br> Registered users list statistics<br>
-## Private Message Blocks
-` !nopmadd <nick> <action> <maxclass> <reason> ` <br> Add blocked PM entry<br><br>
-` !nopmlist ` <br> List of blocked PM entries<br><br>
-` !nopmdel <nick> ` <br> Delete blocked PM entry<br>
-## Authorized User IP
-` !authadd <nick> <lre> ` <br> Add IP authorization entry<br><br>
-` !authmod <identifier> <lre> ` <br> Modify IP authorization entry<br><br>
-` !authlist ` <br> IP authorization list<br><br>
-` !authdel <identifier> ` <br> Delete authorization entry<br>
-## User Ranks
-` !myoprank ` <br> Your operator rank<br><br>
-` !ranexadd <nick> ` <br> Add rank exception<br><br>
-` !ranexlist ` <br> Rank exception list<br><br>
-` !ranexdel <nick> ` <br> Delete rank exception<br><br>
-` !randel <type> <value> ` <br> Remove user or word from rank list<br><br>
-` !ranclean <type> <limit> ` <br> Clean up ranks<br>
-` !mychatrank ` <br> Your chat rank<br><br>
-` !mysharerank ` <br> Your share rank<br><br>
-` !chatranks ` <br> Top 25 chat rankers<br><br>
-` !shareranks ` <br> Top 25 share rankers<br><br>
-` !opranks ` <br> Top 25 operator rankers<br><br>
-` !searranks ` <br> Top 25 search requests<br><br>
-` !wordranks ` <br> Top 25 used words<br><br>
-` !cclive ` <br> Live user location statistics by country<br><br>
-` !citylive <cc> ` <br> Live user location statistics by city<br><br>
-` !cchist ` <br> All time user location statistics<br><br>
-## Watch User IP
-` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
-` !ipwatlist ` <br> List of IP watch entries<br><br>
-` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
-# User Commands
-## User Ranks
-`+mychatrank <br> Your chat rank<br>
-`+mysharerank <br> Your share rank<br>
-`+chatranks <br> Top 25 chat rankers<br>
-`+shareranks <br> Top 25 share rankers<br>
-`+opranks <br> Top 25 operator rankers<br>
-`+searranks <br> Top 25 search requests<br>
-`+wordranks <br> Top 25 used words<br>
-`+cclive <br> Live user location statistics by country<br>
-`+citylive <cc> <br> Live user location statistics by city<br>
-`+cchist <br> All time user location statistics<br>
-## Releases List
-`+reladd <"name"> <"category"> [tth]` <br> Add new release<br>
-`+reldel <type> <name>` <br> Delete releases<br>
-`+rellist <type> <lines> [category or publisher]` <br> List of available releases<br>
-`+relfind <name>` <br> Find release by name or category<br>
-## User Messages
-`+wmset <type> [message]` <br> Set your welcome message<br>
-`+wmshow` <br> Show your welcome messages<br>
-`+offmsg <nick> <message>` <br> Offline message to user<br>
-## User Custom Nicks
-`+nick [nick]` <br> Set custom nick for yourself<br>
-`+realnick <nick>` <br> Get user's real nick<br>
-`+custlist` <br> Custom nick list<br>
-## History
-`+history <lines>` <br> Main chat history<br>
-`+myhistory <lines>` <br> Your main chat history<br>
-## Other User Commands
-`+votekick <nick>` <br> Vote for user to be kicked<br>
-`+mode <mode>` <br> Set your chat mode<br>
-`+calculate <equation>` <br> Calculate an equation<br>
-## Hub Information
-`+news <lines>` <br> Read hub news<br>
-`+showtopic` <br> Current topic<br>
-`+showhubs` <br> Show friendly hubs`
+# Ledokol Operator Chat Commands<br>
+## Chat History
+` !ophistory <lines> ` <br> Operator chat history<br><br>
+` !histdel <text> ` <br> Delete history messages by text<br><br>
+` !histclean ` <br> Delete all history messages<br><br>
+## Chat Mode<br>
+` !mode <lre> <mode> ` <br> Force chat mode for user <br><br>
+` !mode ` <br> Chat mode user list <br><br>
+` !say <nick> <message> ` <br> Speak from other nick <br><br>
+` !clear ` <br> Clear main chat <br><br>
+## Chat Replacer<br>
+` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer <br><br>
+` !repllist ` <br> Chat replacer <br><br>
+` !repldel <identifier> ` <br> Delete chat replacer <br><br>
+` !replexadd <nick or ip> ` <br> Add chat replacer exception <br><br>
+` !replexlist ` <br> Chat replacer exception list <br><br>
+` !replexdel <nick or ip> ` <br> Delete chat replacer exception <br><br>
+## Chat Responder<br>
+`!respadd <"lre"> <"reply"> <maxclass> ` <br> Add chat responder <br><br>
+` !resplist ` <br> Main chat responder list <br><br>
+` !respdel <identifier> ` <br> Delete chat responder <br><br>
+` !respexadd <nick or ip> ` <br> Add chat responder exception <br><br>
+` !respexlist ` <br> Chat responder exception list <br><br>
+` !respexdel <nick or ip> ` <br> Delete chat responder exception  <br><br>
+## Hub News<br>
+` !newsadd <string> ` <br> Add news item <br><br>
+` !newsdel <date> ` <br> Delete news items <br><br>
+## Offline Messages
+` !offlist ` <br> List stored offline messages<br><br>
+` !offdel <date> ` <br> Delete offline messages by date<br><br>
+` !offclean ` <br> Delete all offline messages<br><br>
+## Reminders<br>
+` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> ` <br> Add reminder ` <br><br>
+`  !remlist ` <br> Reminder list ` <br><br>
+`  !remshow <identifier> ` <br> Reminder preview ` <br><br>
+`  !remdel <identifier> ` <br> Delete reminder <br><br>
+## Triggers<br>
+` !trigadd <identifier> <"content"> <minclass> <maxclass> ` <br> Add trigger <br><br>
+` !triglist ` <br> Trigger list <br><br>
+` !trigdel <identifier> ` <br> Delete trigger <br><br>
+## Welcome Messages<br>
+` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br><br>
+` !wmlist ` <br> Welcome message list <br><br>
+` !wmdel <nick> ` <br> Delete user and his welcome messages <br><br>
+# Releases
+` !reladd <"name"> <"category"> [tth] ` <br> Add new release<br><br>
+` !reldel <type> <name> ` <br> Delete releases<br><br>
+` !rellist <type> <lines> [category or publisher] ` <br> List of available releases<br><br>
+` !relfind <name> ` <br> Find release by name or category<br><br>
+<br><br>
+
+# Ledokol User Chat Commands<br>
+` +mode <mode> ` <br> Set your chat mode<br><br>
+` +offmsg <nick> <message> ` <br> Offline message to user<br><br>
+` +calculate <equation> ` <br> Calculate an equation<br><br>
+` +hubnews <lines> ` <br> Read hub news<br><br>
+` +showtopic ` <br> Current topic<br><br>
+` +showhubs ` <br> Show friendly hubs<br><br>
+` +history <lines> ` <br> Main chat history<br><br>
+` +myhistory <lines> ` <br> Your main chat history<br><br>
