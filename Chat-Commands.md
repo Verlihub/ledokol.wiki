@@ -4,7 +4,7 @@
 ` !histdel <text> ` <br> Delete history messages by text<br><br>
 ` !histclean ` <br> Delete all history messages<br><br>
 ## Chat Mode<br>
-` !mode <lre> <mode> ` <br> Force chat mode for user <br><br>
+` !mode <lre> <mode> ` <br> Force chat mode for user 
 * lre = 
 * mode =
  
