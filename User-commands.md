@@ -1,5 +1,5 @@
 # User Commands
-## Ledokol Operator Chat Commands
+## Ledokol Operator User Commands
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br><br>
 ` !gagiplist ` <br> IP gag list<br><br><br><br>
 ` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
