@@ -48,23 +48,9 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Authorizations]()
 
 * [User Commands](https://github.com/Verlihub/ledokol/wiki/User-Commands#user-commands)
- * [PM Block]()
- * [User Ranks]()
- * []()
- * []()
- * []()
- * []()
- * []()
- * []()
- * []()
-
-## Documentation
-
-## Test
- - List of things
-
-Tables | Fields
------------- | -------------
-Column | Things
-
-```Code Block```
+ * [Mute/ Gag User](https://github.com/Verlihub/ledokol/wiki/User-commands#mute-gag-user)
+ * [Bans and Kicks](https://github.com/Verlihub/ledokol/wiki/User-commands#bans-and-kicks)
+ * [Rename User](https://github.com/Verlihub/ledokol/wiki/User-commands#rename-user)
+ * [User Information](https://github.com/Verlihub/ledokol/wiki/User-commands#user-information)
+ * [IP Controls](https://github.com/Verlihub/ledokol/wiki/User-commands#ip-controls)
+ * [Ledokol User Commands](https://github.com/Verlihub/ledokol/wiki/User-commands#ledokol-user-commands)
