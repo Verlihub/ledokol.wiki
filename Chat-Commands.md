@@ -5,8 +5,11 @@
 ### Chat Mode
 
 ``` !mode <lre> <mode> - Force chat mode for user ```
+
 ``` !mode - Chat mode user list ```
+
 ``` !say <nick> <message> - Speak from other nick ```
+
 ``` !clear - Clear main chat ```
 
 ### Chat Replacer
@@ -40,23 +43,32 @@
 ### Hub News
 
 ``` !newsadd <string> - Add news item ```
+
 ``` !newsdel <date> - Delete news items ```
 
 
 ### Reminders
 
 ``` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> - Add reminder ``` 
+
 ```  !remlist - Reminder list ``` 
+
 ```  !remshow <identifier> - Reminder preview ``` 
+
 ```  !remdel <identifier> - Delete reminder ```
 
 ### Triggers
 
 ``` !trigadd <identifier> <"content"> <minclass> <maxclass> - Add trigger ```
+
 ``` !triglist - Trigger list ```
+
 ``` !trigdel <identifier> - Delete trigger ```
 
 ### Welcome Messages
+
 ``` !wmforce <type> <nick> [message] - Force welcome message for user ```
+
 ``` !wmlist - Welcome message list ```
+
 ``` !wmdel <nick> - Delete user and his welcome messages ```
