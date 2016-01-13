@@ -1,40 +1,37 @@
-#Chat Commands<br>
-
-## Ledokol Operator Chat Commands<br>
-### Chat Mode<br>
-` !mode <lre> <mode> ` <br> Force chat mode for user <br>
-` !mode ` <br> Chat mode user list <br>
-` !say <nick> <message> ` <br> Speak from other nick <br>
-` !clear ` <br> Clear main chat <br>
-### Chat Replacer<br>
-` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer <br>
-` !repllist ` <br> Chat replacer <br>
-
-` !repldel <identifier> ` <br> Delete chat replacer <br>
-
-` !replexadd <nick or ip> ` <br> Add chat replacer exception <br>
-` !replexlist ` <br> Chat replacer exception list <br>
-` !replexdel <nick or ip> ` <br> Delete chat replacer exception <br>
-### Chat Responder<br>
-`!respadd <"lre"> <"reply"> <maxclass> ` <br> Add chat responder <br>
-` !resplist ` <br> Main chat responder list <br>
-` !respdel <identifier> ` <br> Delete chat responder <br>
-` !respexadd <nick or ip> ` <br> Add chat responder exception <br>
-` !respexlist ` <br> Chat responder exception list <br>
-` !respexdel <nick or ip> ` <br> Delete chat responder exception  <br>
-### Hub News<br>
-` !newsadd <string> ` <br> Add news item <br>
-` !newsdel <date> ` <br> Delete news items <br>
-### Reminders<br>
-` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> ` <br> Add reminder ` <br>
-`  !remlist ` <br> Reminder list ` <br>
-`  !remshow <identifier> ` <br> Reminder preview ` <br>
-`  !remdel <identifier> ` <br> Delete reminder <br>
-### Triggers<br>
-` !trigadd <identifier> <"content"> <minclass> <maxclass> ` <br> Add trigger <br>
-` !triglist ` <br> Trigger list <br>
-` !trigdel <identifier> ` <br> Delete trigger <br>
-### Welcome Messages<br>
-` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br>
-` !wmlist ` <br> Welcome message list <br>
-` !wmdel <nick> ` <br> Delete user and his welcome messages <br>
+#Chat Commands<br><br>
+## Ledokol Operator Chat Commands<br><br>
+### Chat Mode<br><br>
+` !mode <lre> <mode> ` <br> Force chat mode for user <br><br>
+` !mode ` <br> Chat mode user list <br><br>
+` !say <nick> <message> ` <br> Speak from other nick <br><br>
+` !clear ` <br> Clear main chat <br><br>
+### Chat Replacer<br><br>
+` !repladd <"lre"> <"replace"> <maxclass> [flags] ` <br> Add chat replacer <br><br>
+` !repllist ` <br> Chat replacer <br><br>
+` !repldel <identifier> ` <br> Delete chat replacer <br><br>
+` !replexadd <nick or ip> ` <br> Add chat replacer exception <br><br>
+` !replexlist ` <br> Chat replacer exception list <br><br>
+` !replexdel <nick or ip> ` <br> Delete chat replacer exception <br><br>
+### Chat Responder<br><br>
+`!respadd <"lre"> <"reply"> <maxclass> ` <br> Add chat responder <br><br>
+` !resplist ` <br> Main chat responder list <br><br>
+` !respdel <identifier> ` <br> Delete chat responder <br><br>
+` !respexadd <nick or ip> ` <br> Add chat responder exception <br><br>
+` !respexlist ` <br> Chat responder exception list <br><br>
+` !respexdel <nick or ip> ` <br> Delete chat responder exception  <br><br>
+### Hub News<br><br>
+` !newsadd <string> ` <br> Add news item <br><br>
+` !newsdel <date> ` <br> Delete news items <br><br>
+### Reminders<br><br>
+` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> ` <br> Add reminder ` <br><br>
+`  !remlist ` <br> Reminder list ` <br><br>
+`  !remshow <identifier> ` <br> Reminder preview ` <br><br>
+`  !remdel <identifier> ` <br> Delete reminder <br><br>
+### Triggers<br><br>
+` !trigadd <identifier> <"content"> <minclass> <maxclass> ` <br> Add trigger <br><br>
+` !triglist ` <br> Trigger list <br><br>
+` !trigdel <identifier> ` <br> Delete trigger <br><br>
+### Welcome Messages<br><br>
+` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br><br>
+` !wmlist ` <br> Welcome message list <br><br>
+` !wmdel <nick> ` <br> Delete user and his welcome messages <br><br>
