@@ -10,18 +10,28 @@
 ` !ipinfo <ip> ` <br> IP information<br><br>
 ` !ulog <type> <string> <lines> ` <br> Search in user log<br><br>
 ` !seen <type> <text> ` <br> http://www.te-home.net/?do=hublist user lookup<br><br>
-## Vote Kick
+## Bans and Kicks
+### Hard Bans
+` !hban <lre> <"reason"> ` <br> Add hard IP ban entry<br><br>
+` !hbans ` <br> List of hard IP ban entries<br><br>
+` !hunban <lre> ` <br> Delete hard IP ban entry<br>
+### Vote Kick
 ` !votekickdel <nick> ` <br> Clear kick votes for user<br><br>
 ` !votekicklist ` <br> Vote kick list<br><br>
+` !votekick <nick> ` <br> Vote for user to be kicked<br><br>
 ## Table Functions
 ` !dropip <ip> ` <br> Drop users with IP<br><br>
 ` !oldclean <type> <days or *> [class] ` <br> Clean up tables<br><br>
 ` !readlog <file> <lines> ` <br> Read hub logs<br><br>
 ` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
-## Custom UserName
+## Rename User
+### Custom UserName
 ` !rename <real> <nick> ` <br> Force custom nick for user<br><br>
 ` !custdel <nick> ` <br> Delete custom nick<br>
-## Rename User
+` !nick [nick] ` <br> Set custom nick for yourself<br><br>
+` !realnick <nick> ` <br> Get user's real nick<br><br>
+` !custlist ` <br> Custom nick list<br><br>
+### Rename User
 ` !regname <nick> <nick> ` <br> Change nick of a registered user<br><br>
 ` !reglist <class> <offset> ` <br> List of registered users by class<br><br>
 ` !regfind <nick> ` <br> Search in registered users list<br><br>
@@ -42,14 +52,20 @@
 ` !ranexdel <nick> ` <br> Delete rank exception<br><br>
 ` !randel <type> <value> ` <br> Remove user or word from rank list<br><br>
 ` !ranclean <type> <limit> ` <br> Clean up ranks<br>
-## IP Watch
+` !mychatrank ` <br> Your chat rank<br><br>
+` !mysharerank ` <br> Your share rank<br><br>
+` !chatranks ` <br> Top 25 chat rankers<br><br>
+` !shareranks ` <br> Top 25 share rankers<br><br>
+` !opranks ` <br> Top 25 operator rankers<br><br>
+` !searranks ` <br> Top 25 search requests<br><br>
+` !wordranks ` <br> Top 25 used words<br><br>
+` !cclive ` <br> Live user location statistics by country<br><br>
+` !citylive <cc> ` <br> Live user location statistics by city<br><br>
+` !cchist ` <br> All time user location statistics<br><br>
+## Watch User IP
 ` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
 ` !ipwatlist ` <br> List of IP watch entries<br><br>
 ` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
-## Bans and Kicks
-` !hban <lre> <"reason"> ` <br> Add hard IP ban entry<br><br>
-` !hbans ` <br> List of hard IP ban entries<br><br>
-` !hunban <lre> ` <br> Delete hard IP ban entry<br>
 # Ledokol User Commands
 ## User Ranks
 `+mychatrank <br> Your chat rank<br>
