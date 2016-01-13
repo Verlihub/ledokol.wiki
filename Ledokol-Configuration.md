@@ -485,9 +485,9 @@ Show user IP in chat :: 0 or 1 <br><br>
 ` langfileprefix =  `<br>
 Prefix for translation file :: <br><br>
 <br><br>
-*** Set any *class* variable to 11 to disable the function.
-*** Make sure that everything equivalent and above scanbelowclass are trusted classes.
-*** 0 means disabled and 1 means enabled in 0 or 1 variables.
-*** All changes takes effect immediately, no restart is required.
-*** Read here about asterisk support.
-*** Some variables can be set to empty values, which allows for example the possibility of permanent ban.
+* Set any class variable to 11 to disable the function.
+* Make sure that everything equivalent and above scanbelowclass are trusted classes.
+* 0 means disabled and 1 means enabled in 0 or 1 variables.
+* All changes takes effect immediately, no restart is required.
+* Read here about asterisk support.
+* Some variables can be set to empty values, which allows for example the possibility of permanent ban.
