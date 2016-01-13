@@ -1,4 +1,4 @@
-# Ledokol operator commands:<br>
+# Ledokol Operator Commands<br>
 ` !antiadd <lre> <priority> <action> <flags> ` : Add antispam entry<br>
 ` !antilist ` : Antispam list<br>
 ` !antidel <lre> ` : Delete antispam entry<br>
