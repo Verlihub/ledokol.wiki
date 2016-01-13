@@ -54,4 +54,4 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Rename User](https://github.com/Verlihub/ledokol/wiki/Commands-User#rename-user)
  * [User Information](https://github.com/Verlihub/ledokol/wiki/Commands-User#user-information)
  * [IP Controls](https://github.com/Verlihub/ledokol/wiki/Commands-User#ip-controls)
- * [Ledokol User Commands](https://github.com/Verlihub/ledokol/wiki/Commands-User#ledokol-user-commands)
+ * [Ledokol User Commands](https://github.com/Verlihub/ledokol/wiki/Commands-User#user-commands)
