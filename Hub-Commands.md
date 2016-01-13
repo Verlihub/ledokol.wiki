@@ -30,6 +30,12 @@
 ` !ledohelp ` <br> This list of commands<br><br>
 ` !ledostats ` <br> Ledokol statistics<br>
 ## Tables
-### Experts only
-` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br>
+### Table Functions
+` !dropip <ip> ` <br> Drop users with IP<br><br>
+` !oldclean <type> <days or *> [class] ` <br> Clean up tables<br><br>
+` !readlog <file> <lines> ` <br> Read hub logs<br><br>
+` !lretoplain <lre> ` <br> Convert LRE to plain text<br><br>
+
+### Experts only<
+` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br><br
 
