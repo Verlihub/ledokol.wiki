@@ -2,8 +2,8 @@
 ## Mute/ Gag User
 ### Gag User
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br>
-*<lre> =<br>
-*<flags> =<br>
+* <lre> =<br>
+* <flags> =<br>
 ` !gagiplist ` <br> IP gag list<br><br>
 ` !gagipdel <lre or *> ` <br> Delete IP gag<br><br>
 ` !gagccadd <lre> <flags> ` <br> Add country code gag<br><br>
