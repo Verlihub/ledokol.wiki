@@ -66,144 +66,144 @@ Message that appears on filtered search<br><br>
 <br><br>
 <br><br>
 ` classnotianti = 3 `<br>
-<br><br>
+Minimum user class to notify about antispam occurrences and actions :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiex = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotisefi = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiav = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotimich = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiflood = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotigagip = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnoticom = 5 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotisay = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotirepl = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotikick = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiban = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotireg = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnoticonfig = 5 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiredir = 5 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotibadctm = 11 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiunk = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotioff = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiledoact = 5 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiprotoflood = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiauth = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiwelcome = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotibotpm = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotihardban = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiipwatch = 10 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotiblist = 3 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnoticust = 0 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotipeakuc = 0 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` classnotipeakts = 0 `<br>
-<br><br>
+Minimum user class to notify about      :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br><br>
 ` micheck = 1 `<br>
-<br><br>
+Forbidden MyInfo check is globally enabled :: 0 or 1<br><br>
 ` micallall = 0 `<br>
-<br><br>
+Make MyInfo check much more intensive :: 0 or 1<br><br>
 ` michnick = 1 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michdesc = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michtag = 1 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michconn = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michemail = 1 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michshare = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michip = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michcc = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michdns = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michsup = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michver = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michfakenum = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michfakediv = 0 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michclone = 1 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` michsameip = 1 `<br>
-<br><br>
+Forbidden          check is enabled :: 0 or 1<br><br>
 ` minickmessage = Forbidden nick detected: * `<br>
 <br><br>
 ` midescmessage = Forbidden description detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` mitagmessage = Forbidden tag detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` miconnmessage = Forbidden connection type detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` miemailmessage = Forbidden email detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` misharemessage = Forbidden share size detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` miipmessage = Forbidden IP address detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` miccmessage = Forbidden country code detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` midnsmessage = Forbidden DNS detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` misupmessage = Forbidden client supports detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` mivermessage = Forbidden NMDC version detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` mifakemessage = Fake share detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` miclonemessage = Clone of yourself detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` misameipmessage = Connection from same IP detected: * `<br>
-<br><br>
+Reason on forbidden           kick :: "text"<br><br>
 ` mitbantime = 3h `<br>
-<br><br>
+Temporary ban time on bad MyInfo occurrence :: #s, #m, #h, #d, #w #M or #y where # represents a number<br><br>
 ` miclonekicktime = 30m `<br>
 <br><br>
 <br><br>
 ` kickunkusers = 0 `<br>
-<br><br>
+Kick users who send unknown garbage protocol commands :: 0 or 1<br><br>
 ` unkbeforelogin = 0 `<br>
 <br><br>
 ` unktbantime = 3h `<br>
-<br><br>
+Temporary ban time for users who send unknown garbage protocol commands :: #s, #m, #h, #d, #w #M or #y where # represents a number<br><br>
 ` unkkickreason = Unknown protocol command detected from your client: * `<br>
-<br><br>
+Reason on unknown protocol command kick :: "text"<br><br>
 <br><br>
 ` authrunning = 0 `<br>
-<br><br>
+IP authorization is enabled :: 0 or 1<br><br>
 ` authmessage = Your IP doesn't match the authorization IP set for your nick. `<br>
-<br><br>
+Message on unauthorized connection :: Text<br><br>
 <br><br>
 ` regnewpubenable = 1 `<br>
 <br><br>
@@ -234,13 +234,13 @@ Action on kick of registered user :: 0, 1 or 2<br><br>
 <br><br>
 <br><br>
 ` custnickclass = 3 `<br>
-<br><br>
+Minimum class that is allowed to use custom nicks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` custlistclass = 0 `<br>
-<br><br>
+Minimum class that is allowed to use custom nicks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` custmaxlen = 64 `<br>
-<br><br>
+Maximum length for a custom nick :: 3 to 64<br><br>
 ` savecustnicks = 1 `<br>
-<br><br>
+Save custom nicks when user logs out, hub is restarted, script is unloaded, or the feature is disabled :: 0 or 1<br><br>
 <br><br>
 ` opkeyclass = 11 `<br>
 <br><br>
@@ -257,24 +257,24 @@ Action on kick of registered user :: 0, 1 or 2<br><br>
 <br><br>
 <br><br>
 ` reluseclass = 0 `<br>
-<br><br>
+Minimum class that is allowed to use release list :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` relmodclass = 3 `<br>
 <br><br>
 ` welcomeclass = 3 `<br>
-<br><br>
+Minimum class that is allowed to use welcome messages :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` offmsgclass = 3 `<br>
-<br><br>
+Minimum class that is allowed to use offline messenger :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` mchistclass = 0 `<br>
 <br><br>
 ` chatmodeclass = 3 `<br>
 <br><br>
 ` sayclass = 3 `<br>
-<br><br>
+Minimum operator class that is allowed to use say command :: 3, 4, 5, 10 or 11<br><br>
 ` clearclass = 3 `<br>
 <br><br>
 <br><br>
 ` chatrunning = 1 `<br>
-<br><br>
+Chatroom feature is enabled :: 0 or 1<br><br>
 ` ccroomrunning = 0 `<br>
 <br><br>
 ` ccroomstyle = # <cc> `<br>
@@ -293,52 +293,52 @@ Action on kick of registered user :: 0, 1 or 2<br><br>
 <br><br>
 <br><br>
 ` remrunning = 1 `<br>
-<br><br>
+Reminder feature is enabled :: 0 or 1<br><br>
 ` trigrunning = 0 `<br>
-<br><br>
+Trigger feature is enabled :: 0 or 1<br><br>
 ` replrunning = 1 `<br>
-<br><br>
+Replace feature is enabled :: 0 or 1<br><br>
 ` replprotect = 0 `<br>
 <br><br>
 ` resprunning = 1 `<br>
-<br><br>
+Chat Responder feature is enabled :: 0 or 1<br><br>
 ` respdelay = 1 `<br>
 <br><br>
 <br><br>
 ` newsclass = 0 `<br>
-<br><br>
+Minimum class to use hub news :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` newsautolines = 0 `<br>
 <br><br>
 <br><br>
 ` chatrankclass = 1 `<br>
-<br><br>
+Minimum class to use chat ranks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` sharerankclass = 1 `<br>
-<br><br>
+Minimum class to use share ranks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` shareranmin = 500 `<br>
-<br><br>
+Minimum share in GiB to use share ranks :: 1 to 1024<br><br>
 ` oprankclass = 3 `<br>
-<br><br>
+Minimum class to use operator ranks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` searrankclass = 3 `<br>
 <br><br>
 ` wordrankclass = 3 `<br>
-<br><br>
+Minimum class to use word ranks :: 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 ` wordranmin = 5 `<br>
-<br><br>
+Minimum length of a word to use in word ranks :: 1 to 25<br><br>
 ` wordranmax = 25 `<br>
-<br><br>
+Maximum length of a word to use in word ranks :: 1 to 100<br><br>
 ` ranklimit = 25 `<br>
-<br><br>
+Limit for rank lists :: 1 to 999<br><br>
 ` ccstatsclass = 0 `<br>
 <br><br>
 ` savecchistory = 0 `<br>
 <br><br>
 <br><br>
 ` histlimit = 500 `<br>
-<br><br>
+Maximum number of messages that can be stored for chat history :: 0 to 999<br><br>
 ` histbotmsg = 1 `<br>
-<br><br>
+Log messages written from bot :: 0 or 1<br><br>
 ` histautolines = 15 `<br>
-<br><br>
+Number of MC lines to automatically send on connect :: 0 to 100<br><br>
 ` ophistautolines = 0 `<br>
 <br><br>
 ` histautolinemax = 256 `<br>
@@ -353,34 +353,34 @@ Action on kick of registered user :: 0, 1 or 2<br><br>
 ` addspecialver = 0 `<br>
 <br><br>
 ` addledobot = 0 `<br>
-<br><br>
+Add Ledokol bot to user list :: 0 or 1<br><br>
 ` ledobotnick = # Ledokol `<br>
-<br><br>
+Nick of Ledokol bot :: Text<br><br>
 ` ledobotmail =  `<br>
-<br><br>
+Ledokol bot Email:: Text<br><br>
 ` ledobotsize = -1 `<br>
-<br><br>
+Ledokol bot Share Size:: Text<br><br>
 <br><br>
 ` useextrafeed = 0 `<br>
-<br><br>
+Use another feed room instead of Ledokol bot or operators chat :: 0 or 1<br><br>
 ` extrafeednick = # Feed `<br>
-<br><br>
+The nick of another feed room :: Text<br><br>
 <br><br>
 ` timebotint = 0 `<br>
-<br><br>
+Time interval in seconds :: 0 to 86400<br><br>
 ` timebotnick = # %d/%m %H:%M `<br>
-<br><br>
+Defines how time bot nick will look :: <br><br>
 ` fasttimebot = 0 `<br>
 <br><br>
 <br><br>
 ` srvtimediff = 0 `<br>
-<br><br>
+Server time zone difference in seconds :: -43200 to 43200<br><br>
 ` longdateformat = %Y-%m-%d `<br>
 <br><br>
 ` dateformat = %d/%m `<br>
-<br><br>
+Date format to use all over the script ::<br><br>
 ` timeformat = %H:%M `<br>
-<br><br>
+Time format to use all over the script ::<br><br>
 ` shrtuptimefmt = %s:%s:%s:%s:%s `<br>
 <br><br>
 <br><br>
@@ -473,15 +473,21 @@ Action on kick of registered user :: 0, 1 or 2<br><br>
 <br><br>
 <br><br>
 ` funrandomchat = 0 `<br>
-<br><br>
+Fun random nick chat is enabled :: 0 or 1 <br><br>
 ` useripsupport = 1 `<br>
 <br><br>
 ` useripinchat = 0 `<br>
-<br><br>
+Show user IP in chat :: 0 or 1 <br><br>
 ` tolowcharcase = 0 `<br>
 <br><br>
 ` translitmode = 0 `<br>
 <br><br>
 ` langfileprefix =  `<br>
+Prefix for translation file :: <br><br>
 <br><br>
-<br><br>
+*** Set any *class* variable to 11 to disable the function.
+*** Make sure that everything equivalent and above scanbelowclass are trusted classes.
+*** 0 means disabled and 1 means enabled in 0 or 1 variables.
+*** All changes takes effect immediately, no restart is required.
+*** Read here about asterisk support.
+*** Some variables can be set to empty values, which allows for example the possibility of permanent ban.
