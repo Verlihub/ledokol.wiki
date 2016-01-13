@@ -33,7 +33,7 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [User Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#welcome-messages)
 
 * [Hub Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#hub-commands)
- * [Right Click Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
+ * [Right Click Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#right-click-commands)
  * [Custom Script Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#custom-script-commands)
  * [Friendly Hubs](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#friendly-hubs)
  * [Antivirus Control](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#antivirus-control)
@@ -41,10 +41,10 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Tables](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#tables)
 
 * [Security Commands](https://github.com/Verlihub/ledokol/wiki/Security-Commands#security-commands)
- * [Anti-Advertisement]()
- * [Search Filters]()
- * [MyInfo Filters]()
- * [Exceptions]()
+ * [Anti-Advertisement](https://github.com/Verlihub/ledokol/wiki/Security-Commands#anti-advertising)
+ * [Search Filters](https://github.com/Verlihub/ledokol/wiki/Security-Commands#search-filters)
+ * [MyInfo Filters](https://github.com/Verlihub/ledokol/wiki/Security-Commands#myinfo-filters)
+ * [Exceptions](https://github.com/Verlihub/ledokol/wiki/Security-Commands#protection)
  * [Authorizations]()
 
 * [User Commands](https://github.com/Verlihub/ledokol/wiki/User-Commands#user-commands)
