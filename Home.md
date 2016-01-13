@@ -15,8 +15,8 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
 ## Configuration
 ### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
 ## Features
-*### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
-*### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-User-Commands)
+### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
+### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-User-Commands)
 
 ***
 
