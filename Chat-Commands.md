@@ -1,4 +1,4 @@
-# Operator Chat Commands<br>
+# Ledokol Operator Chat Commands<br>
 ## Chat History
 ` !ophistory <lines> ` <br> Operator chat history<br><br>
 ` !histdel <text> ` <br> Delete history messages by text<br><br>
@@ -42,8 +42,6 @@
 ` !wmforce <type> <nick> [message] ` <br> Force welcome message for user <br><br>
 ` !wmlist ` <br> Welcome message list <br><br>
 ` !wmdel <nick> ` <br> Delete user and his welcome messages <br><br>
-` !wmset <type> [message] ` <br> Set your welcome message<br><br>
-` !wmshow ` <br> Show your welcome messages<br><br>
 # Releases
 ` !reladd <"name"> <"category"> [tth] ` <br> Add new release<br><br>
 ` !reldel <type> <name> ` <br> Delete releases<br><br>
@@ -51,4 +49,12 @@
 ` !relfind <name> ` <br> Find release by name or category<br><br>
 <br><br>
 
-# User Chat Commands<br>
+# Ledokol User Chat Commands<br>
+` +mode <mode> ` <br> Set your chat mode<br><br>
+` +offmsg <nick> <message> ` <br> Offline message to user<br><br>
+` +calculate <equation> ` <br> Calculate an equation<br><br>
+` +hubnews <lines> ` <br> Read hub news<br><br>
+` +showtopic ` <br> Current topic<br><br>
+` +showhubs ` <br> Show friendly hubs<br><br>
+` +history <lines> ` <br> Main chat history<br><br>
+` +myhistory <lines> ` <br> Your main chat history<br><br>
