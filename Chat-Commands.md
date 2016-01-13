@@ -2,6 +2,13 @@
 
 ## Ledokol Operator Chat Commands
 
+### Chat Mode
+
+``` !mode <lre> <mode> - Force chat mode for user ```
+``` !mode - Chat mode user list ```
+``` !say <nick> <message> - Speak from other nick ```
+``` !clear - Clear main chat ```
+
 ### Chat Replacer
 
 ``` !repladd <"lre"> <"replace"> <maxclass> [flags] - Add chat replacer ```
@@ -35,12 +42,6 @@
 ``` !newsadd <string> - Add news item ```
 ``` !newsdel <date> - Delete news items ```
 
-### Random Chat
-
-``` !mode <lre> <mode> - Force chat mode for user ```
-``` !mode - Chat mode user list ```
-``` !say <nick> <message> - Speak from other nick ```
-``` !clear - Clear main chat ```
 
 ### Reminders
 
