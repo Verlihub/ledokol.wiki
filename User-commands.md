@@ -56,26 +56,26 @@
 `+citylive <cc> <br> Live user location statistics by city<br>
 `+cchist <br> All time user location statistics<br>
 ## Releases List
-`+reladd <"name"> <"category"> [tth] <br> Add new release<br>
-`+reldel <type> <name> <br> Delete releases<br>
-`+rellist <type> <lines> [category or publisher] <br> List of available releases<br>
-`+relfind <name> <br> Find release by name or category<br>
+`+reladd <"name"> <"category"> [tth]` <br> Add new release<br>
+`+reldel <type> <name>` <br> Delete releases<br>
+`+rellist <type> <lines> [category or publisher]` <br> List of available releases<br>
+`+relfind <name>` <br> Find release by name or category<br>
 ## User Messages
-`+wmset <type> [message] <br> Set your welcome message<br>
-`+wmshow <br> Show your welcome messages<br>
-`+offmsg <nick> <message> <br> Offline message to user<br>
+`+wmset <type> [message]` <br> Set your welcome message<br>
+`+wmshow` <br> Show your welcome messages<br>
+`+offmsg <nick> <message>` <br> Offline message to user<br>
 ## User Custom Nicks
-`+nick [nick] <br> Set custom nick for yourself<br>
-`+realnick <nick> <br> Get user's real nick<br>
-`+custlist <br> Custom nick list<br>
+`+nick [nick]` <br> Set custom nick for yourself<br>
+`+realnick <nick>` <br> Get user's real nick<br>
+`+custlist` <br> Custom nick list<br>
 ## History
-`+history <lines> <br> Main chat history<br>
-`+myhistory <lines> <br> Your main chat history<br>
+`+history <lines>` <br> Main chat history<br>
+`+myhistory <lines>` <br> Your main chat history<br>
 ## Other User Commands
-`+votekick <nick> <br> Vote for user to be kicked<br>
-`+mode <mode> <br> Set your chat mode<br>
-`+calculate <equation> <br> Calculate an equation<br>
+`+votekick <nick>` <br> Vote for user to be kicked<br>
+`+mode <mode>` <br> Set your chat mode<br>
+`+calculate <equation>` <br> Calculate an equation<br>
 ## Hub Information
-`+news <lines> <br> Read hub news<br>
-`+showtopic <br> Current topic<br>
-`+showhubs <br> Show friendly hubs`
+`+news <lines>` <br> Read hub news<br>
+`+showtopic` <br> Current topic<br>
+`+showhubs` <br> Show friendly hubs`
