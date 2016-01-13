@@ -30,6 +30,6 @@
 ` !ledohelp ` <br> This list of commands<br><br>
 ` !ledostats ` <br> Ledokol statistics<br>
 ## Tables
-### Experts only<
-` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br><br
+### Experts only
+` !ledokoluninstallisconfirmed ` <br> Remove all Ledokol tables and files<br>
 
