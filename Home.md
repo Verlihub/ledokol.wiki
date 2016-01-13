@@ -6,12 +6,16 @@ Ledokol is the Russian word for icebreaker, in this case it is the largest multi
 
 ## License
 This script is free software written in Lua and released under the GPL license,  (which is [GPL v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)),
+
 ## Download
 You can download [Ledokol](http://ledo.feardc.net/) here.
+
 ## DC Support Hub
-You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for assistance.
+You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
+
 ## Features
-* [Chat Commands](https://github.com/Eco-logical/ledokol/wiki/Chat-Commands#chat-commands)
+
+* [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
  * Random Chat
  * Chat Responder
  * Reminders
@@ -20,7 +24,7 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
  * 
  * 
-* [Chatroom Commands](https://github.com/Eco-logical/ledokol/wiki/Chatroom-Commands#chatroom-commands)
+* [Chatroom Commands](https://github.com/Verlihub/ledokol/wiki/Chatroom-Commands#chatroom-commands)
  * Random Chat
  * Chat Responder
  * Reminders
@@ -30,7 +34,7 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
  * 
 
-* [Entertainment Commands](https://github.com/Eco-logical/ledokol/wiki/Entertainment-Commands#entertainment-commands)
+* [Entertainment Commands](https://github.com/Verlihub/ledokol/wiki/Entertainment-Commands#entertainment-commands)
  * 
  * 
  * 
@@ -40,8 +44,8 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
  * 
 
-* [Hub Commands](https://github.com/Eco-logical/ledokol/wiki/Hub-Commands#hub-commands)
- * [Notification Controls](https://github.com/Eco-logical/ledokol/wiki/Chat-Commands#chat-commands)
+* [Hub Commands](https://github.com/Verlihub/ledokol/wiki/Hub-Commands#hub-commands)
+ * [Notification Controls](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
  * 
  * 
  * 
@@ -52,14 +56,14 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * 
  * 
 
-* [Security Commands](https://github.com/Eco-logical/ledokol/wiki/Security-Commands#security-commands)
+* [Security Commands](https://github.com/Verlihub/ledokol/wiki/Security-Commands#security-commands)
  * Anti-Advertisement
  * Search Filters
  * MyInfo Filters
  * Exceptions
  * Authorizations
 
-* [User Commands](https://github.com/Eco-logical/ledokol/wiki/User-Commands#user-commands)
+* [User Commands](https://github.com/Verlihub/ledokol/wiki/User-Commands#user-commands)
  * PM Block
  * 
  * 
