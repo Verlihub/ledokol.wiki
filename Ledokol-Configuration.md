@@ -4,10 +4,8 @@
 ` commandstopm = 1 ` : Ledokol command output destination is PM :: 0 or 1<br>
 <br>
 ` scanbelowclass = 2 ` : Class below this will be scanned for different actions that are enabled :: 1, 2, 3, 4, 5 or 10<br>
-` thirdacttime = 1d ` : Temporary ban time for 3'rd action :: #s, #m, #h, #d, #w
-#M or #y where # represents a number<br>
-` seventhacttime =  ` : Temporary ban time for 7'th action :: #s, #m, #h, #d, #w
-#M or #y where # represents a number<br>
+` thirdacttime = 1d ` : Temporary ban time for 3'rd action :: #s, #m, #h, #d, #w #M or #y where # represents a number<br>
+` seventhacttime =  ` : Temporary ban time for 7'th action :: #s, #m, #h, #d, #w #M or #y where # represents a number<br>
 ` sixthactaddr = someothergreat.hub:411 ` : Redirect address for 6'th action :: Hub address<br>
 ` ninthactrepmsg = Sorry. I won't be spamming this hub again. ` : <br>
 <br>
