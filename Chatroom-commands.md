@@ -1,4 +1,5 @@
 # Operator Chatroom Commands
+## Chatrooms
 ` !chatadd <nick> <description> <minclass> <maxclass> <cc> `<br> Add chatroom<br><br>
 ` !chatlist `<br> Chatroom list<br><br>
 ` !chatdel <nick> `<br> Delete chatroom<br><br>
