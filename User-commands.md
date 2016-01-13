@@ -1,4 +1,4 @@
-# Ledokol Operator User Commands
+# Operator User Commands
 ## Mute/ Gag User
 ### Gag User
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br>
@@ -54,7 +54,7 @@
 ` !ipwatadd <lre> <"reason"> <result> ` <br> Add IP watch entry<br><br>
 ` !ipwatlist ` <br> List of IP watch entries<br><br>
 ` !ipwatdel <lre> ` <br> Delete IP watch entry<br>
-# Ledokol User Commands
+# User Commands
 ## User Ranks
 `+mychatrank <br> Your chat rank<br>
 `+mysharerank <br> Your share rank<br>
