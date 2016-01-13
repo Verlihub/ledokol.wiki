@@ -24,7 +24,7 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
  * [Chat Mode](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-mode)
  * [Chat Replacer](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-replacer)
  * [Chat Responder](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-responder)
- * [News](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#news)
+ * [News Items](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#news-items)
  * [Offline Messages](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#offline-messages)
  * [Releases](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#welcome-messages)
  * [Reminders](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#reminders)
