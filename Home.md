@@ -14,6 +14,7 @@ You can download [Ledokol](http://ledo.feardc.net/) here.
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
 
 ## Features
+### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
 ### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
 ### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-User-Commands)
 
