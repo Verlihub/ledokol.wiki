@@ -14,7 +14,8 @@ You can download [Ledokol](http://ledo.feardc.net/) here.
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
 
 ## Features
-
+### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
+### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-User-Commands)
 * [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Chat-Commands#chat-commands)
  * [Random Chat]()
  * [Chat Responder]()
