@@ -107,12 +107,12 @@
 ` authmessage = Your IP doesn't match the authorization IP set for your nick. ` : <br>
 <br>
 ` regnewpubenable = 1 ` : <br>
-` regnewpubmsgreg = Fire a Bowl and Welcome our New 420 Member: <nick> ` : <br>
-` regnewpubmsgvip =  ` : <br>
-` regnewpubmsgop =  ` : <br>
-` regnewpubmsgcheef =  ` : <br>
-` regnewpubmsgadmin =  ` : <br>
-` regnewpubmsgmaster =  ` : <br>
+` regnewpubmsgreg = Welcome our New Member: <nick> ` : <br>
+` regnewpubmsgvip =  Welcome our New Member: <nick>` : <br>
+` regnewpubmsgop =  Welcome our New Member: <nick>` : <br>
+` regnewpubmsgcheef =  Welcome our New Member: <nick>` : <br>
+` regnewpubmsgadmin =  Welcome our New Member: <nick>` : <br>
+` regnewpubmsgmaster =  Welcome our New Member: <nick>` : <br>
 <br>
 ` regkickaction = 1 ` : <br>
 ` regmechatcnt = 0 ` : <br>
