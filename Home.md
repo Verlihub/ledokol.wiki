@@ -18,12 +18,11 @@ You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.ve
 
 ## Configuration
 ### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
+***
 ## Features
 ### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
 ### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Commands-User)
-
 ***
-
 * [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Commands-Chat#chat-commands)
  * [Chat History](https://github.com/Verlihub/ledokol/wiki/Commands-Chat#chat-history)
  * [Chat Mode](https://github.com/Verlihub/ledokol/wiki/Commands-Chat#chat-mode)
