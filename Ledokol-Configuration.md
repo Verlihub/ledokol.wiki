@@ -138,7 +138,7 @@ action<br>
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 Message that appears on filtered search | string | "text"<br>
-___<br>
+___
 ##### ` avsearchint`
  **Default Value: `30`**
 
