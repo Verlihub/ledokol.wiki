@@ -138,7 +138,7 @@ action<br>
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 Message that appears on filtered search | string | "text"<br>
-___
+___<br>
 ##### ` avsearchint`
  **Default Value: `30`**
 
@@ -418,14 +418,14 @@ Minimum user class to notify about setting a Custom Nick  | int | 0, 1, 2, 3, 4,
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about Peak User Count in MC | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Peak User Count in Main Chat (MC) | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotipeakts`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about Peak Share Counts in MC | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Peak Share Counts in Main Chat (MC) | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ___
 ##### ` micheck`
@@ -433,247 +433,245 @@ ___
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden MyInfo check is globally enabled | int | 0 or 1<br>
+Forbidden MyInfo check is globally enabled | bool| 0 or 1<br>
 <br>
 ##### ` micallall`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Make MyInfo check much more intensive | int | 0 or 1<br>
+Make MyInfo check much more intensive | bool | 0 or 1<br>
 <br>
 ##### ` michnick`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Nick** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michdesc`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Description** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michtag`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Tag** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michconn`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Connection** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michemail`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Email** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michshare`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Share** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michip`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **IP** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michcc`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Country Code** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michdns`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **DNS** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michsup`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **???** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michver`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Client Version** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michfakenum`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Fake Share Number** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michfakediv`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **???** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michclone`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Clone** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` michsameip`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Forbidden          check is enabled | int | 0 or 1<br>
+Forbidden **Same IP** check is enabled | bool | 0 or 1<br>
 <br>
 ##### ` minickmessage`
  **Default Value: `Forbidden nick detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Forbidden ** ** message | string | "text"<br>
 <br>
 ##### ` midescmessage`
  **Default Value: `Forbidden description detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Description** message  | int | "text"<br>
 <br>
 ##### ` mitagmessage`
  **Default Value: `Forbidden tag detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Tag** message  | int | "text"<br>
 <br>
 ##### ` miconnmessage`
  **Default Value: `Forbidden connection type detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Connection** message  | int | "text"<br>
 <br>
 ##### ` miemailmessage`
  **Default Value: `Forbidden email detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Email** message  | int | "text"<br>
 <br>
 ##### ` misharemessage`
  **Default Value: `Forbidden share size detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Share** message  | int | "text"<br>
 <br>
 ##### ` miipmessage`
  **Default Value: `Forbidden IP address detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **IP** message  | int | "text"<br>
 <br>
 ##### ` miccmessage`
  **Default Value: `Forbidden country code detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Country Code** message  | int | "text"<br>
 <br>
 ##### ` midnsmessage`
  **Default Value: `Forbidden DNS detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **DNS** message  | int | "text"<br>
 <br>
 ##### ` misupmessage`
  **Default Value: `Forbidden client supports detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **???** message  | int | "text"<br>
 <br>
 ##### ` mivermessage`
  **Default Value: `Forbidden NMDC version detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Version** message  | int | "text"<br>
 <br>
 ##### ` mifakemessage`
  **Default Value: `Fake share detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Fake Share** message  | int | "text"<br>
 <br>
 ##### ` miclonemessage`
  **Default Value: `Clone of yourself detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Clone** message  | int | "text"<br>
 <br>
 ##### ` misameipmessage`
  **Default Value: `Connection from same IP detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on forbidden           kick | int | "text"<br>
+Forbidden **Same IP** message  | int | "text"<br>
 <br>
 ##### ` mitbantime`
  **Default Value: `3h`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Temporary ban time on bad MyInfo occurrence | int | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
+Temporary ban time for a bad MyInfo occurrence | string | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
 <br>
 ##### ` miclonekicktime`
  **Default Value: `30m`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Kick time for a Detected Clone | string | #s, #m, #h, #d, #w #M or #y where # represents a number<br><br>
 <br>
 ##### ` kickunkusers`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Kick users who send unknown garbage protocol commands | int | 0 or 1<br>
+Kick users who send unknown garbage protocol commands | bool | 0 or 1<br>
 <br>
 ##### ` unkbeforelogin`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+ ??| ?? | ??<br>
 <br>
 ##### ` unktbantime`
  **Default Value: `3h`**
@@ -687,7 +685,7 @@ Temporary ban time for users who send unknown garbage protocol commands | int | 
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason on unknown protocol command kick | int | "text"<br>
+Reason on unknown protocol command kick | string | "text"<br>
 <br>
 <br>
 <br>
@@ -696,125 +694,120 @@ Reason on unknown protocol command kick | int | "text"<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-IP authorization is enabled | int | 0 or 1<br>
+User IP authorization is enabled | int | 0 or 1<br>
 <br>
 ##### ` authmessage`
  **Default Value: `Your IP doesn't match the authorization IP set for your nick.`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Message on unauthorized connection | int | Text<br>
-<br>
-<br>
+Message on unauthorized connection | string | Text<br>
 <br>
 ##### ` regnewpubenable`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 1 user <br>
 <br>
 ##### ` regnewpubmsgreg`
  **Default Value: `Welcome our New Member: <nick>`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 1 (Reg) user <br>
 <br>
 ##### ` regnewpubmsgvip`
  **Default Value: ` Welcome our New Member: <nick>`
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 2 (VIP) user <br>
 <br>
 ##### ` regnewpubmsgop`
  **Default Value: ` Welcome our New Member: <nick>`
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 3 (Op) user <br>
 <br>
 ##### ` regnewpubmsgcheef`
  **Default Value: ` Welcome our New Member: <nick>`
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 4 (Cheef) user <br>
 <br>
 ##### ` regnewpubmsgadmin`
  **Default Value: ` Welcome our New Member: <nick>`
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable a message for a newly registered Class 5 (Admin) user <br>
 <br>
 ##### ` regnewpubmsgmaster`
  **Default Value: ` Welcome our New Member: <nick>`
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Enable a message for a newly registered Class 10 (Master) user <br>
 <br>
 ##### ` regkickaction`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Action on kick of registered user | int | 0, 1 or 2<br>
+Action on kick of a registered user | int | 0, 1 or 2<br>
 <br>
 ##### ` regmechatcnt`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Reports registered user count to Main Chat (MC)<br>
 <br>
 ##### ` regmeuptime`
  **Default Value: `0.5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Amount of Time the regme count has been active | ?? | ??<br>
 <br>
 ##### ` searchuptime`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Amount of Time the Search Monitor has been active<br>
 <br>
 ##### ` searuptimeact`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Search Uptime Action | | <br>
 <br>
 ##### ` showuseruptime`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
+Shows the User Uptime in Main Chat (MC) | bool | 0 or 1<br>
 <br>
-<br>
-<br>
-<br>
+
 ##### ` custnickclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class that is allowed to use custom nicks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class that is allowed to use the custom nick command | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` custlistclass`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class that is allowed to use custom nicks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class that is allowed to view the custom nick list | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` custmaxlen`
  **Default Value: `64`**
@@ -830,204 +823,194 @@ Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 Save custom nicks when user logs out, hub is restarted, script is unloaded, or the feature is disabled | int | 0 or 1<br>
 <br>
-<br>
-<br>
 ##### ` opkeyclass`
  **Default Value: `11`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
+Minimum class to appear in the user list as an operator | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+_Note: User only appears as an operator in the user list. This does not override other configured class values_<br>
 ##### ` opkeyshare`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Operator Share Value | int | 0-999999999999<br>
 <br>
 ##### ` opkeyself`
  **Default Value: `11`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+?? | ?? | ???<br>
 <br>
 ##### ` enablevipkick`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enables Class 2 (VIP) users to kick users equal or below their class | bool | 0 or 1<br>
 <br>
 ##### ` votekickclass`
  **Default Value: `11`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Class enabled to use the vote kick function | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` votekickcount`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Number of votes before a user is kicked from the hub | int | 0-9<br>
 <br>
 ##### ` reluseclass`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class that is allowed to use release list | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class that is allowed to use the Release List | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` relmodclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum class that is allowed to modify the Release List | int | 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br>
 ##### ` welcomeclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class that is allowed to use welcome messages | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class that is allowed to use the Welcome Messages | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` offmsgclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class that is allowed to use offline messenger | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class that is allowed to use Offline Messenger | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
-##### ` mchistclass`
+##### ` Main Chat (MC)histclass`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum class that is allowed to view Main Chat History | int | 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br>
 ##### ` chatmodeclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum class that is allowed to use the Chat Mode Function | int | 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br>
 ##### ` sayclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum operator class that is allowed to use say command | int | 3, 4, 5, 10 or 11<br>
+Minimum operator class that is allowed to use Say Command | int | 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` clearclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Minimum class that is allowed to Clear Main Chat| int | 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br>
 ##### ` chatrunning`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Chatroom feature is enabled | int | 0 or 1<br>
+Chatroom feature is enabled | bool | 0 or 1<br>
 <br>
 ##### ` ccroomrunning`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Country Code Based Chatrooms are created when a new user from a CC enters in the hub | bool | 0 or 1<br>
 <br>
 ##### ` ccroomstyle`
  **Default Value: `# <cc>`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
+Country Code Style to Display in the User List | string | text<br>
+_These inputs are typically variables used by the hub to display certian text._<br>
 ##### ` ccroomautocls`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Clears the unused Country Code Chatrooms when no users exist for a particular country<br>
 <br>
 ##### ` ccroommancls`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+?? | ?? | ??<br>
 <br>
 ##### ` roomusernotify`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Notify chatroom Users when a new user enters the room<br>
 <br>
 ##### ` chathistlimit`
  **Default Value: `300`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Chat History Limit | int| 0-999<br>
 <br>
 ##### ` chathistbotmsg`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Chat History Bot Message | bool | 0 or 1<br>
 <br>
 ##### ` chathistipclass`
  **Default Value: `11`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+?? | ?? | <br>
 <br>
 ##### ` remrunning`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reminder feature is enabled | int | 0 or 1<br>
+Reminder feature is enabled | bool | 0 or 1<br>
 <br>
 ##### ` trigrunning`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Trigger feature is enabled | int | 0 or 1<br>
+Trigger feature is enabled | bool | 0 or 1<br>
 <br>
 ##### ` replrunning`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Replace feature is enabled | int | 0 or 1<br>
+Replace feature is enabled | bool | 0 or 1<br>
 <br>
 ##### ` replprotect`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Replacer Protect | int | 0 or 1<br>
 <br>
 ##### ` resprunning`
  **Default Value: `1`**
@@ -1041,25 +1024,21 @@ Chat Responder feature is enabled | int | 0 or 1<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Amount of time in **seconds** before the responder sends the message <br>
 <br>
 ##### ` newsclass`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class to use hub news | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class to use the Hub News | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` newsautolines`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Number of Lines to display when the Hub news is automatically triggered on Connection<br>
 <br>
 ##### ` chatrankclass`
  **Default Value: `1`**
@@ -1080,7 +1059,7 @@ Minimum class to use share ranks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum share in GiB to use share ranks | int | 1 to 1024<br>
+Minimum share in GB to use share ranks | int | 1 to 1024<br>
 <br>
 ##### ` oprankclass`
  **Default Value: `3`**
@@ -1094,49 +1073,49 @@ Minimum class to use operator ranks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum class to use Search Ranks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br><br>
 <br>
 ##### ` wordrankclass`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum class to use word ranks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum class to use Word Ranks | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` wordranmin`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum length of a word to use in word ranks | int | 1 to 25<br>
+Minimum length of a word to use in Word Ranks | int | 1 to 25<br>
 <br>
 ##### ` wordranmax`
  **Default Value: `25`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Maximum length of a word to use in word ranks | int | 1 to 100<br>
+Maximum length of a word to use in Word Ranks | int | 1 to 100<br>
 <br>
 ##### ` ranklimit`
  **Default Value: `25`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Limit for rank lists | int | 1 to 999<br>
+Number of Users to use for Rank Lists | int | 1 to 999<br>
 <br>
 ##### ` ccstatsclass`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum class to use Country Code Stats | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` savecchistory`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Enable/Disable Saving of the Country Code Ranks<br>
 <br>
 <br>
 <br>
@@ -1152,68 +1131,66 @@ Maximum number of messages that can be stored for chat history | int | 0 to 999<
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Log messages written from bot | int | 0 or 1<br>
+Log messages written from bot | bool | 0 or 1<br>
 <br>
 ##### ` histautolines`
  **Default Value: `15`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Number of MC lines to automatically send on connect | int | 0 to 100<br>
+Number of Main Chat (MC) lines to automatically send on connect | int | 0 to 100<br>
 <br>
 ##### ` ophistautolines`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Number of lines to display automatically on connection for Operator Chat history | int | 0 - 999<br>
 <br>
 ##### ` histautolinemax`
  **Default Value: `256`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Maximum number of lines to display for automatic chat history| int | 0 - 999<br>
 <br>
 ##### ` histautonewlinedel`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+??? | ??? | ???<br>
 <br>
 ##### ` histshowipclass`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Minimum Class to Display IP in chat history | int |  0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` autoupdcheck`
  **Default Value: `24`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Number of minutes to automaticly check for Ledokol Update | int | 0-99<br>
 <br>
 ##### ` addspecialver`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Add Special Version to the Ledokol Bot | bool | 0 or 1<br>
 <br>
 ##### ` addledobot`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Add Ledokol bot to user list | int | 0 or 1<br>
+Add Ledokol Bot to user list | int | 0 or 1<br>
 <br>
 ##### ` ledobotnick`
- **Default Value: `# Ledokol`**
+ **Default Value: `#Ledokol`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
@@ -1224,55 +1201,49 @@ Nick of Ledokol bot | int | Text<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Ledokol bot Email:: Text<br>
+Ledokol bot Email| string | "text"<br>
 <br>
 ##### ` ledobotsize`
  **Default Value: `-1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Ledokol bot Share Size:: Text<br>
-<br>
-<br>
+Ledokol bot Share Size| string | "text"<br>
 <br>
 ##### ` useextrafeed`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Use another feed room instead of Ledokol bot or operators chat | int | 0 or 1<br>
+Use another feed room instead of Ledokol bot or operators chat | bool | 0 or 1<br>
 <br>
 ##### ` extrafeednick`
  **Default Value: `# Feed`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-The nick of another feed room | int | Text<br>
-<br>
-<br>
+The nick of the extra feed room | string | "text"<br>
 <br>
 ##### ` timebotint`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Time interval in seconds | int | 0 to 86400<br>
+Time interval in **seconds** | int | 0 to 86400<br>
 <br>
 ##### ` timebotnick`
  **Default Value: `# %d/%m %H:%M`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Defines how time bot nick will look | int | <br>
-<br>
+Defines how time bot nick will look | string | "text"<br>
+_This Command uses LUA time variables to display the time in the user list _<br>
 ##### ` fasttimebot`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+Enables the time Bot to update the time more quickly thus is cost more resources on the server | bool | 0 or 1<br>
 <br>
 ##### ` srvtimediff`
  **Default Value: `0`**
@@ -1286,30 +1257,28 @@ Server time zone difference in seconds | int | -43200 to 43200<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Defines the display for the Long Date format<br>
 <br>
 ##### ` dateformat`
  **Default Value: `%d/%m`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Date format to use all over the script ::<br>
+Date format to use throughout the script and database | string | "text"<br>
 <br>
 ##### ` timeformat`
  **Default Value: `%H:%M`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Time format to use all over the script ::<br>
+Time format to use throughout the script and database | string | "text"<br>
 <br>
 ##### ` shrtuptimefmt`
  **Default Value: `%s:%s:%s:%s:%s`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-<br>
+??? Format for ??? | string| "text"<br>
 <br>
 ##### ` statscollint`
  **Default Value: `0`**
@@ -1443,7 +1412,7 @@ Command Description | Input Type | Accepted Parameters
 <br>
 <br>
 <br>
-##### ` protofloodctmcnt`
+##### ` protofloodctMain Chat (MC)nt`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
@@ -1607,7 +1576,7 @@ Command Description | Input Type | Accepted Parameters
 <br>
 <br>
 <br>
-##### ` funrandomchat`
+##### ` funrandoMain Chat (MC)hat`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
@@ -1649,5 +1618,4 @@ Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 Prefix for translation file | int | <br>
 <br>
-<br>
-<br>
+
