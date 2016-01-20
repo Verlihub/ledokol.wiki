@@ -2,7 +2,7 @@
 
 ***
 
-Ledokol is the Russian word for Icebreaker, in this case it is the largest multi-function DirectConnect Security and Entertainment script with more than fifty different abilities for Verlihub. 
+Ledokol is the Russian word for Icebreaker, in this case it is the largest multi-function DirectConnect Security and Entertainment script with more than fifty different capabilities for the Verlihub Direct Connect Project. 
 
 ## License
 This script is free software written in Lua and released under the GPL license,  (which is [GPL v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
