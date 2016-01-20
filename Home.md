@@ -10,8 +10,11 @@ This script is free software written in Lua and released under the GPL license, 
 ## Download
 You can download [Ledokol](http://ledo.feardc.net/) here.
 
+## Installation
+
 ## DC Support Hub
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
+
 ## Configuration
 ### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
 ## Features
