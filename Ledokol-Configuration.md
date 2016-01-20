@@ -8,8 +8,8 @@ Below are the default configuration values for Ledokol, the configuration descri
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum operator class that can use Ledokol operator commands | int | 3, 4, 5 or 10<br><br>
-
+Minimum operator class that can use Ledokol operator commands | int | 3, 4, 5 or 10
+<br>
 ` minusrcommandclass = 0 `<br>
 
 Command Description | Input Type | Accepted Parameters
