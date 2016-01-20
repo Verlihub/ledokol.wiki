@@ -17,11 +17,11 @@ Ledokol is a [Lua](http://www.lua.org/) script which can be placed in the ~/myhu
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
 
 ## Configuration
-### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
+#### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
 ***
 ## Features
-### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
-### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Commands-User)
+#### [Operator Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Operator-Commands)
+#### [User Commands](https://github.com/Verlihub/ledokol/wiki/Ledokol-Commands-User)
 ***
 * [Chat Commands](https://github.com/Verlihub/ledokol/wiki/Commands-Chat#chat-commands)
  * [Chat History](https://github.com/Verlihub/ledokol/wiki/Commands-Chat#chat-history)
