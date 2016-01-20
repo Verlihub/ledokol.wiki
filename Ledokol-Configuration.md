@@ -45,92 +45,91 @@ Class below this will be scanned for different actions that are enabled | int | 
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Temporary ban time for 3rd action | int | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
+Temporary ban time for 3rd action | string | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
 <br>
 ##### ` seventhacttime`
  **Default Value: ``**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Temporary ban time for 7th action | int | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
+Temporary ban time for 7th action | string | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
 <br>
 ##### ` sixthactaddr`
  **Default Value: `"nemesis.te-home.net"`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Redirect address for 6th action | int | Hub address<br>
+Redirect address for 6th action | string | Hub address<br>
 <br>
 ##### ` ninthactrepmsg`
  **Default Value: `Sorry. I won't be spamming this hub again.`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
+Redirect address for 6th action | string | Hub address<br>
 <br>
 ##### ` enableantispam`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Antispam is enabled | int | 0 or 1<br>
+Antispam is enabled | bool | 0 or 1<br>
 <br>
 ##### ` antispamdebug`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Antispam is DeBug enabled | int | 0 or 1<br>
+Antispam DeBug is enabled | bool | 0 or 1<br>
 <br>
 ##### ` antibelowclass`
  **Default Value: `2`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Minimum Class that AntiSpam scan below | int | 1, 2, 3, 4, 5 or 10<br><br>
 <br>
 ##### ` allowspamtoops`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+Reports AntiSpam to Operator Chat is enabled | bool | 0 or 1<br>
 <br>
 ##### ` checkcmdspam`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+ | bool | 0 or 1<br>
 <br>
 ##### ` antikreason`
  **Default Value: `Spam detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason that is used on antispam kick and temporary ban action ::"text"<br>
+Reason that is used on antispam kick and temporary ban action | string | "text"<br>
 <br>
 ##### ` antimessage`
  **Default Value: `Your message wasn't sent due to spam detection. Please contact the hub administration if you disagree with this decision.`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Message that appears to user on spam occurrence | int | Text<br>
-<br>
-<br>
+Message that appears to user on spam occurrence | string | "text"<br>
 <br>
 ##### ` enablesearfilt`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Search filter is enabled | int | 0 or 1<br>
+Search filter is enabled | bool | 0 or 1<br>
 <br>
 ##### ` sefireason`
  **Default Value: `Forbidden search request detected: *`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reason that is used on search filter kick and temporary ban
+Reason that is used on search filter kick and temporary ban | string | "text"
 action<br>
 <br>
 ##### ` searfiltmsg`
