@@ -2,7 +2,13 @@
 ## Default Ledokol Configuration
 Below are the default configuration values for Ledokol, the configuration descriptions and the accepted configuration values. 
 ### Configuration Notes
-Where a text or string value is required "quoted text" is required when submitting the command through the hubs command line.
+_Where a text or string value is required "quoted text" is required when submitting the command through the hubs command line._
+_Set any class variable to 11 to disable the function._
+_Make sure that everything equivalent and above scanbelowclass are trusted classes._
+_0 means disabled and 1 means enabled in 0 or 1 variables._
+_All changes takes effect immediately, no restart is required._
+_Read here about asterisk support._
+_Some variables can be set to empty values, which allows for example the possibility of permanent ban._
 
 ***
 ##### ` mincommandclass = 4 `<br>
@@ -1197,9 +1203,3 @@ Prefix for translation file | int | <br>
 <br>
 <br>
 <br>
-* Set any class variable to 11 to disable the function.
-* Make sure that everything equivalent and above scanbelowclass are trusted classes.
-* 0 means disabled and 1 means enabled in 0 or 1 variables.
-* All changes takes effect immediately, no restart is required.
-* Read here about asterisk support.
-* Some variables can be set to empty values, which allows for example the possibility of permanent ban.
