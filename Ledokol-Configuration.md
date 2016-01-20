@@ -1,6 +1,9 @@
 # Ledokol Configuration
 ## Default Ledokol Configuration
 Below are the default configuration values for Ledokol, the configuration descriptions and the accepted configuration values. 
+### Configuration Notes
+Where a text or string value is required "quoted text" is required when submitting the command through the hubs command line.
+
 ***
 ##### ` mincommandclass = 4 `<br>
 Command Description | Input Type | Accepted Parameters
