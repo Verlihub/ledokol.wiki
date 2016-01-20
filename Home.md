@@ -5,13 +5,13 @@
 Ledokol is the Russian word for Icebreaker, in this case it is the largest multi-function [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Security and Entertainment script with more than fifty different capabilities for the [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Project. 
 
 ## License
-This script is free software written in Lua and released under the GPL license,  (which is [GPL v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
+This script is free software written in [Lua](http://www.lua.org/) and released under the GPL license,  (which is [GPL v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
 
 ## Download
 [Ledokol](http://ledo.feardc.net/) can be download directly from <http://ledo.feardc.net/> or you may clone the [repository](https://github.com/Verlihub/ledokol).
 
 ## Installation
-Ledokol is an LUA Script which can be placed in the ~/myhub/scripts folder of your [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) installation. The LUA plugin must be enabled for the script to work. The script can then be loaded like any other Lua script from the hub command line with >> !luaload ~/myhub/scripts/leodokol.lua.
+Ledokol is a [Lua](http://www.lua.org/) script which can be placed in the ~/myhub/scripts folder of your [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) installation. The LUA plugin must be enabled for the script to work. The script can then be loaded like any other Lua script from the hub command line with >> !luaload ~/myhub/scripts/leodokol.lua.
 
 ## DC Support Hub
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
