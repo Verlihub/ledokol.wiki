@@ -41,9 +41,6 @@ Redirect address for 6th action | int | Hub address<br>
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 <br>
-<br>
-<br>
-<br>
 ##### ` enableantispam = 1 `<br>
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
