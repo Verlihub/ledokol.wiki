@@ -11,7 +11,7 @@ This script is free software written in [Lua](http://www.lua.org/) and released 
 [Ledokol](http://ledo.feardc.net/) can be download directly from <http://ledo.feardc.net/> or you may clone the [repository](https://github.com/Verlihub/ledokol).
 
 ## Installation
-Ledokol is a [Lua](http://www.lua.org/) script which can be placed in the ~/myhub/scripts folder of your [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) installation. The LUA plugin must be enabled for the script to work. The script can then be loaded like any other Lua script from the hub command line with >> !luaload ~/myhub/scripts/leodokol.lua.
+Ledokol is a [Lua](http://www.lua.org/) script which can be placed in the ~/myhub/scripts folder of your [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) installation. The LUA plugin must be enabled for the script to work. The script can then be loaded like any other [Lua](http://www.lua.org/) script from the hub command line with >> **!luaload ~/myhub/scripts/leodokol.lua**.
 
 ## DC Support Hub
 You may visit the Verlihub Administrator Zone (VAZ) support hub @ dchub://hub.verlihub.net:7777 for more assistance.
