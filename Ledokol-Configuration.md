@@ -2,13 +2,13 @@
 ## Default Ledokol Configuration
 Below are the default configuration values for Ledokol, the configuration descriptions and the accepted configuration values. 
 ### Configuration Notes
-* _Where a text or string value is required "quoted text" is required when submitting the command through the hubs command line._<br>
-* _Set any class variable to 11 to disable the function._<br>
-* _Make sure that everything equivalent and above scanbelowclass are trusted classes._
-* _0 means disabled and 1 means enabled in 0 or 1 variables._
-* _All changes takes effect immediately, no restart is required._
-* _Read here about asterisk support._
-* _Some variables can be set to empty values, which allows for example the possibility of permanent ban._
+* Where a text or string value is required "quoted text" should be used when submitting the command through the hubs command line unless otherwise noted.
+* Set any class variable to 11 to disable the function.
+* Make sure that everything equivalent and above scanbelowclass are trusted classes.
+* 0 means disabled and 1 means enabled in 0 or 1 variables.
+* All changes takes effect immediately, no restart is required.
+* Read here about asterisk support.
+* Some variables can be set to empty values, which allows for example the possibility of permanent ban.
 
 _ _ _
 
@@ -48,7 +48,7 @@ Command Description | Input Type | Accepted Parameters
 Temporary ban time for 3rd action | string | #s, #m, #h, #d, #w #M or #y where # represents a number<br>
 <br>
 ##### ` seventhacttime`
- **Default Value: ``**
+ **Default Value: ` `**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
@@ -94,7 +94,7 @@ Minimum Class that AntiSpam scan below | int | 1, 2, 3, 4, 5 or 10<br><br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Reports AntiSpam to Operator Chat is enabled | bool | 0 or 1<br>
+AntiSpam is allowed to Operators is enabled | bool | 0 or 1<br>
 <br>
 ##### ` checkcmdspam`
  **Default Value: `1`**
@@ -137,95 +137,93 @@ action<br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Message that appears on filtered search<br>
-<br>
-<br>
-<br>
+Message that appears on filtered search | string | "text"<br>
+___<br>
 ##### ` avsearchint`
  **Default Value: `30`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Search Interval in seconds | int | 1-999 <br>
 <br>
 ##### ` avfilediff`
  **Default Value: `256`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Search Interval in seconds | int | 1-999 <br><br>
 <br>
 ##### ` avfilecount`
  **Default Value: `30`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Search Interval in seconds | int | 1-999 <br><br>
 <br>
 ##### ` avuserfree`
  **Default Value: `180`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Search Interval in seconds | int | 1-999 <br><br>
 <br>
 ##### ` avfeedverb`
  **Default Value: `2`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus feed message ???? | int | 1-999 <br><br>
 <br>
 ##### ` avsendtodb`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus ???? | int | 1-999 <br><br>
 <br>
 ##### ` avdbloadint`
  **Default Value: `30`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus ??? | int | 1-999 <br><br>
 <br>
 ##### ` avrandrequest`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus ???? | int | 1-999 <br><br>
 <br>
 ##### ` avsearservaddr`
- **Default Value: ``**
+ **Default Value: ` `**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus ???? | int | 1-999 <br><br>
 <br>
 ##### ` avsearservport`
  **Default Value: `4112`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Search Bot Port | int | 1-99999 <br><br>
 <br>
 ##### ` avdetaction`
  **Default Value: `1`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
+AntiVirus Detection Action | int | 0, 1, 2 , 3 <br><br>
 <br>
 ##### ` avkicktext`
  **Default Value: `Virus spreaders are not welcome here _ban_30d`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
+AntiVirus kick message send to the user | string| "text" <br><br>
 <br>
-<br>
-
+___
 ##### ` classnotianti`
  **Default Value: `3`**
 
@@ -238,199 +236,198 @@ Minimum user class to notify about antispam occurrences and actions | int | 0, 1
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about AntiSpam Exception Occurance | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotisefi`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Search Filter Occurance| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiav`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about AntiVirus Occurance | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotimich`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about  MyInfo??    | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiflood`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Flood Occurance | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotigagip`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about  IP Gag Occurance| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnoticom`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about All Command Usage    | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotisay`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about !say Command usage | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotirepl`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Replys to the Security Bot | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotikick`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Kick Occurances| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiban`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Ban Occurances| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotireg`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about User Registration Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnoticonfig`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Configuration Changes| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiredir`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Redirects     | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotibadctm`
  **Default Value: `11`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about  Bad "Connect to Me" Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiunk`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Unknown Command Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotioff`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Offline Message Occurances    | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiledoact`
  **Default Value: `5`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Ledokol Actions  | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiprotoflood`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about ProtoFlood Occurances  | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiauth`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Authenticated IP Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiwelcome`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about  Welcome Messages| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotibotpm`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Messages Sent to the bot | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotihardban`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Hard Ban Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiipwatch`
  **Default Value: `10`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about  IP Watch Occurances| int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotiblist`
  **Default Value: `3`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
-<br>
+Minimum user class to notify about Blacklist Occurances | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+_Blacklist is a seperate Python Bot that monitors watchlists for blacklisted IPs from various sources _<br>
 ##### ` classnoticust`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about setting a Custom Nick  | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotipeakuc`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Peak User Count in MC | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
 ##### ` classnotipeakts`
  **Default Value: `0`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Minimum user class to notify about      | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
+Minimum user class to notify about Peak Share Counts in MC | int | 0, 1, 2, 3, 4, 5, 10 or 11<br>
 <br>
-<br>
-<br>
+___
 ##### ` micheck`
  **Default Value: `1`**
 
@@ -1223,7 +1220,7 @@ Command Description | Input Type | Accepted Parameters
 Nick of Ledokol bot | int | Text<br>
 <br>
 ##### ` ledobotmail`
- **Default Value: ``**
+ **Default Value: ` `**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
@@ -1535,7 +1532,7 @@ Command Description | Input Type | Accepted Parameters
 <br>
 <br>
 ##### ` codecharsep`
- **Default Value: ``**
+ **Default Value: ` `**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
@@ -1646,7 +1643,7 @@ Command Description | Input Type | Accepted Parameters
 <br>
 <br>
 ##### ` langfileprefix`
- **Default Value: ``**
+ **Default Value: ` `**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
