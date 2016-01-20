@@ -8,7 +8,7 @@ Ledokol is the Russian word for Icebreaker, in this case it is the largest multi
 This script is free software written in Lua and released under the GPL license,  (which is [GPL v2.0](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
 
 ## Download
-You can download [Ledokol](http://ledo.feardc.net/) here.
+[Ledokol](http://ledo.feardc.net/) can be download directly from [http://ledo.feardc.net/] or you may clone the [repository](https://github.com/Verlihub/ledokol).
 
 ## Installation
 Ledokol is an LUA Script which can be placed in the ~/myhub/scripts folder of your [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) installation. The LUA plugin must be enabled for the script to work. The script can then be loaded like any other Lua script from the hub command line with >> !luaload ~/myhub/scripts/leodokol.lua.
