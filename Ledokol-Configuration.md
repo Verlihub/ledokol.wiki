@@ -836,6 +836,7 @@ _Note: User only appears as an operator in the user list. This does not override
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
 Operator Share Value | int | 0-999999999999<br>
+This grants a key to any user registered or not a key if they share more than the set value.  Values are in Gigabytes
 <br>
 ##### ` opkeyself`
  **Default Value: `11`**
