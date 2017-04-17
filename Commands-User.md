@@ -1,4 +1,5 @@
 # Operator User Commands
+- In this guide \<lre\> refers to a LUA regular expression<br>
 ## Mute/ Gag User
 ### Gag User
 ` !gagipadd <lre> <flags> ` <br> Add IP gag<br>
