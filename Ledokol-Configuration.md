@@ -1566,17 +1566,16 @@ Command Description | Input Type | Accepted Parameters
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-<br>
-<br>
-##### ` enablecmdlog`
- **Default Value: `1`**
+<br><br>
 
-Command Description | Input Type | Accepted Parameters
---- | --- | ---
-<br>
-<br>
-<br>
-<br>
+Variable | Type | Default
+`enablecmdlog` | int | 0
+Description | Value
+Disabled | 0
+Log operator commands | 1
+Log operator and user commands | 2
+<br><br>
+
 ##### ` funrandoMain Chat (MC)hat`
  **Default Value: `0`**
 
