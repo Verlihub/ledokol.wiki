@@ -1,11 +1,11 @@
-#Ledokol Wiki
+# Ledokol Wiki
 
 ***
 
 Ledokol is the Russian word for Icebreaker, in this case it is the largest multi-function [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Security and Entertainment script with more than fifty different capabilities for the [Verlihub](https://github.com/Verlihub/verlihub-1.0.0) [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Project. 
 
 ## Change Log
-Updated functionality can be found [here] (http://ledo.feardc.net/dev/ChangeLog.txt)
+Updated functionality can be found [here](http://ledo.feardc.net/dev/ChangeLog.txt).
 
 ## Download
 [Ledokol](http://ledo.feardc.net/) can be download directly from <http://ledo.feardc.net/> or you may clone the [repository](https://github.com/Verlihub/ledokol).
