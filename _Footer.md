@@ -1,1 +1,1 @@
-Copyright © 2007-2017 RoLex
+© 2007-2021 RoLex
