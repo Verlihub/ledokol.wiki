@@ -1,4 +1,4 @@
 Ledokol Script Menu<br>
-* [Downloads](http://ledo.feardc.net/)<br>
+* [Downloads](https://ledo.feardc.net/)<br>
 * [Transifex](https://www.transifex.com/feardc/ledokol/)
 * [Verlihub](https://github.com/Verlihub/verlihub)
