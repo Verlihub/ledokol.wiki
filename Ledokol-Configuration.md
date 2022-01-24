@@ -1616,10 +1616,10 @@ Command Description | Input Type | Accepted Parameters
 <br>
 <br>
 ##### ` langfileprefix`
- **Default Value: ` `**
+ **Default Value: `en`**
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-Prefix for translation file | int | <br>
+Prefix for translation file | string | <br>
 <br>
 
