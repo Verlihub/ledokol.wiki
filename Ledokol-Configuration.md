@@ -200,7 +200,7 @@ AntiVirus ???? | int | 1-999 <br><br>
 
 Command Description | Input Type | Accepted Parameters
 --- | --- | ---
-AntiVirus ???? | int | 1-999 <br><br>
+AntiVirus ???? | string | URL <br><br>
 <br>
 ##### ` avsearservport`
  **Default Value: `4112`**
