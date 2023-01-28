@@ -51,10 +51,15 @@ flags |
 ` !offdel <date> ` <br> Delete offline messages by date<br><br>
 ` !offclean ` <br> Delete all offline messages<br><br>
 ## Reminders<br>
+Reminders will only work if you enable reminder process by setting `remrunning` to `1`. 
 ` !remadd <identifier> <content> <minclass> <maxclass> <destination> <interval> ` <br> Add reminder ` <br><br>
 `  !remlist ` <br> Reminder list ` <br><br>
 `  !remshow <identifier> ` <br> Reminder preview ` <br><br>
 `  !remdel <identifier> ` <br> Delete reminder <br><br>
+
+* `<destination>` : 0 - Main Chat, 1 - Private Chat, 2 - Both Main Chat and Private Chat
+* `<interval>` : Interval time in minutes.
+
 ## Triggers<br>
 ` !trigadd <identifier> <"content"> <minclass> <maxclass> ` <br> Add trigger <br><br>
 ` !triglist ` <br> Trigger list <br><br>
