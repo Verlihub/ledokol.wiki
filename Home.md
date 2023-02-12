@@ -6,7 +6,7 @@ Ledokol stands for Russian word - icebreaker. In this case it's the largest mult
 Updated functionality can be found [here](https://ledo.feardc.net/dev/ChangeLog.txt).
 
 ## Download
-[Ledokol](https://ledo.feardc.net/) can be download directly from <https://ledo.feardc.net/> or you may clone the [repository](https://github.com/verlihub/ledokol).
+Ledokol can be download directly from <https://ledo.feardc.net/> or you may clone the [repository](https://github.com/verlihub/ledokol).
 
 ## License
 This script is free software written in [Lua](https://www.lua.org/) and released under the [GPL license](https://www.gnu.org/licenses/gpl-3.0.html).
