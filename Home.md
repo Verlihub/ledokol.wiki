@@ -1,23 +1,21 @@
 # Ledokol Wiki
 
-***
-
-Ledokol is the Russian word for Icebreaker, in this case it is the largest multi-function [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Security and Entertainment script with more than fifty different capabilities for the [Verlihub](https://github.com/Verlihub/verlihub) [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(file_sharing)) Project.
+Ledokol stands for Russian word - icebreaker. In this case it's the largest multifunctional security and entertainment Lua script with over seventy different features for [Verlihub](https://github.com/verlihub/verlihub).
 
 ## Change Log
 Updated functionality can be found [here](https://ledo.feardc.net/dev/ChangeLog.txt).
 
 ## Download
-[Ledokol](https://ledo.feardc.net/) can be download directly from <https://ledo.feardc.net/> or you may clone the [repository](https://github.com/Verlihub/ledokol).
+[Ledokol](https://ledo.feardc.net/) can be download directly from <https://ledo.feardc.net/> or you may clone the [repository](https://github.com/verlihub/ledokol).
 
 ## License
-This script is free software written in [Lua](https://www.lua.org/) and released under the GPL license,  (which is [GPL v2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
+This script is free software written in [Lua](https://www.lua.org/) and released under the [GPL license](https://www.gnu.org/licenses/gpl-3.0.html).
 
 ## Installation
-Ledokol is a [Lua](https://www.lua.org/) script which can be placed in the /scripts/ folder of your [Verlihub](https://github.com/Verlihub/verlihub) installation. The [Lua](https://www.lua.org/) plugin must be enabled for the script to work. The script can then be loaded like any other [Lua](https://www.lua.org/) script from the hub command line with >> **!luaload leodokol.lua**.
+Ledokol is a [Lua](https://www.lua.org/) script which can be placed in the /scripts/ folder of your [Verlihub](https://github.com/Verlihub/verlihub) installation. The [Lua](https://www.lua.org/) plugin must be enabled for the script to work. The script can then be loaded like any other [Lua](https://www.lua.org/) script from the hub command line with >> **!luaload ledokol.lua**.
 
 ## DC Support Hub
-You may visit the Verlihub Administrator Zone (VAZ) support hub @ nmdcs://hub.verlihub.net:7777 for more assistance.
+You may visit the Verlihub Administrator Zone (VAZ) support hub at nmdcs://hub.verlihub.net:7777 for more assistance.
 
 ## Configuration
 #### [Ledokol Configuration](https://github.com/Verlihub/ledokol/wiki/Ledokol-Configuration)
